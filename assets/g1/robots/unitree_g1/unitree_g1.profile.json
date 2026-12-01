@@ -1,0 +1,105 @@
+{
+ "format": "esasim.robot-profile/1",
+ "name": "Unitree G1",
+ "model": "unitree_g1.xml",
+ "view": "unitree_g1.robot.json",
+ "source": {
+  "from": "MuJoCo Menagerie unitree_g1 (meshes) and MuJoCo Playground's G1 (physics: collision shapes, keyframes); motors after Unitree's G1 29-DOF rev 1.0 description and Unitree RL Lab's actuator models",
+  "license": "BSD-3-Clause (Unitree Robotics); Apache-2.0 (MuJoCo Playground)"
+ },
+ "base": "pelvis",
+ "body": {
+  "feet": ["left_ankle_roll_link", "right_ankle_roll_link"],
+  "torso": "torso_link",
+  "standing_height": "auto",
+  "fall_height": 0.35,
+  "step_height": 0.06,
+  "legs": 2
+ },
+ "joint_groups": {
+  "hips_yaw_roll": ".*_hip_(yaw|roll)_joint",
+  "hips_pitch": ".*_hip_pitch_joint",
+  "knees": ".*_knee_joint",
+  "ankles": ".*_ankle_(pitch|roll)_joint",
+  "torso": "waist_(yaw|roll|pitch)_joint",
+  "arms": ".*_(shoulder_[a-z]+|elbow)_joint",
+  "wrists": ".*_wrist_(roll|pitch|yaw)_joint",
+  "hips_yaw": ".*_hip_yaw_joint",
+  "hips_roll": ".*_hip_roll_joint",
+  "ankles_pitch": ".*_ankle_pitch_joint",
+  "ankles_roll": ".*_ankle_roll_joint",
+  "waist_yaw": "waist_yaw_joint",
+  "waist_roll_pitch": "waist_(roll|pitch)_joint",
+  "wrists_roll": ".*_wrist_roll_joint",
+  "wrists_pitch_yaw": ".*_wrist_(pitch|yaw)_joint"
+ },
+ "default_pose": {
+  "hips_yaw_roll": 0.0,
+  "hips_pitch": -0.312,
+  "knees": 0.669,
+  ".*_ankle_pitch_joint": -0.363,
+  ".*_ankle_roll_joint": 0.0,
+  "waist_(yaw|roll)_joint": 0.0,
+  "waist_pitch_joint": 0.073,
+  ".*_shoulder_pitch_joint": 0.2,
+  "left_shoulder_roll_joint": 0.2,
+  "right_shoulder_roll_joint": -0.2,
+  ".*_shoulder_yaw_joint": 0.0,
+  ".*_elbow_joint": 0.6,
+  "wrists": 0.0
+ },
+ "actuators": [
+  {"group": "hips_pitch", "motor": "unitree-n7520-14.3", "kp": 75, "kv": 2},
+  {"group": "hips_yaw", "motor": "unitree-n7520-14.3", "kp": 75, "kv": 2},
+  {"group": "hips_roll", "motor": "unitree-n7520-22.5", "kp": 75, "kv": 2},
+  {"group": "knees", "motor": "unitree-n7520-22.5", "kp": 75, "kv": 2},
+  {"group": "ankles_pitch", "motor": "unitree-n5020-16-x2", "kp": 20, "kv": 1},
+  {"group": "ankles_roll", "motor": "unitree-n5020-16-x2", "kp": 2, "kv": 0.2},
+  {"group": "waist_yaw", "motor": "unitree-n7520-14.3", "kp": 75, "kv": 2},
+  {"group": "waist_roll_pitch", "motor": "unitree-n5020-16-x2", "kp": 75, "kv": 2},
+  {"group": "arms", "motor": "unitree-n5020-16", "kp": 75, "kv": 2},
+  {"group": "wrists_roll", "motor": "unitree-n5020-16", "kp": 2, "kv": 0.2},
+  {"group": "wrists_pitch_yaw", "motor": "unitree-w4010-25", "kp": 2, "kv": 0.2}
+ ],
+ "control": {
+  "rate_hz": 50,
+  "action": "joint_position",
+  "action_scale": 0.5
+ },
+ "sensors": [
+  {"id": "imu", "type": "imu", "name": "IMU", "mount": {"link": "pelvis"}, "rate_hz": 200, "latency_ms": 2,
+   "noise": {"gyro": 0.2, "gravity": 0.05}, "outputs": ["base_ang_vel", "projected_gravity"]},
+  {"id": "encoders", "type": "joint_encoders", "name": "Joint encoders", "joints": "all", "rate_hz": 500, "latency_ms": 1,
+   "noise": {"position": 0.01, "velocity": 1.5}, "outputs": ["joint_pos", "joint_vel"]},
+  {"id": "foot_contacts", "type": "contact", "name": "Foot contacts", "bodies": "feet", "threshold_n": 1.0, "outputs": ["feet_contact"]},
+  {"id": "estimator", "type": "state_estimator", "name": "State estimator", "inputs": ["imu", "encoders", "foot_contacts"],
+   "noise": {"velocity": 0.1}, "outputs": ["base_lin_vel"]},
+  {"id": "d435", "type": "depth_camera", "name": "Depth camera · RealSense D435i", "mount": {"link": "torso_link"},
+   "resolution": [848, 480], "fov_deg": [87, 58], "range_m": [0.3, 3.0], "rate_hz": 30, "latency_ms": 30,
+   "noise": {"depth_pct": 2.0}, "outputs": ["depth_image", "height_map"]},
+  {"id": "mid360", "type": "lidar", "name": "Lidar · Livox MID-360", "mount": {"link": "torso_link"}, "fov_deg": [360, 59],
+   "elevation_deg": [-7, 52], "range_m": [0.1, 40.0], "rate_hz": 10, "points_per_s": 200000, "latency_ms": 100,
+   "noise": {"range_m": 0.02, "height_m": 0.03}, "outputs": ["point_cloud", "height_map"],
+   "note": "height_map: an elevation map round the robot, built from the lidar's points (10 Hz) and re-centred on the robot's odometry at every control step; so it lags the robot by about 40 ms, not the lidar's 100 ms"},
+  {"id": "ground_truth", "type": "privileged", "name": "Simulator truth (training only)", "outputs": ["height_scan", "base_height", "feet_contact"],
+   "note": "Exact values only a simulator knows: for the critic, or for a teacher policy to distil from."}
+ ],
+ "observations": {
+  "policy": [
+   {"term": "base_lin_vel", "from": "estimator"},
+   {"term": "base_ang_vel", "from": "imu", "scale": 0.25},
+   {"term": "projected_gravity", "from": "imu"},
+   {"term": "velocity_command", "from": "command"},
+   {"term": "joint_pos", "from": "encoders"},
+   {"term": "joint_vel", "from": "encoders", "scale": 0.05},
+   {"term": "last_action", "from": "policy"},
+   {"term": "gait_clock", "from": "policy"},
+   {"term": "height_map", "from": "mid360", "params": {"size": [1.6, 1.0], "spacing": 0.1}, "delay_steps": 2, "hold_steps": 1}
+  ],
+  "critic": [
+   {"term": "feet_contact", "from": "ground_truth", "params": {"bodies": "@feet"}},
+   {"term": "base_height", "from": "ground_truth"},
+   {"term": "height_scan", "from": "ground_truth", "params": {"size": [1.6, 1.0], "spacing": 0.1}}
+  ]
+ }
+}

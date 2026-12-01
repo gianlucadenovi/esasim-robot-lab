@@ -1,0 +1,117 @@
+{
+ "format": "esasim.prop/1",
+ "name": "gap-two-platforms",
+ "title": "Gap \u00b7 two platforms 30 cm apart",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  2.7,
+  1.2,
+  0.2
+ ],
+ "bounds": [
+  [
+   -1.35,
+   -0.6,
+   0.0
+  ],
+  [
+   1.35,
+   0.6,
+   0.2
+  ]
+ ],
+ "fixed": true,
+ "model": "gap-two-platforms_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1324.8,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1
+  ],
+  "inertia_kgm2": [
+   1063.152,
+   908.592,
+   163.392
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.75,
+    0.0,
+    0.1
+   ],
+   "half_size": [
+    0.6,
+    0.6,
+    0.1
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 662.4,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.75,
+    0.0,
+    0.1
+   ],
+   "half_size": [
+    0.6,
+    0.6,
+    0.1
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 662.4,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Stepping across a gap without a foot falling in.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

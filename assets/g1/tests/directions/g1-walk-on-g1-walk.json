@@ -1,0 +1,170 @@
+{
+ "format": "esasim.robot-directions/1",
+ "task": "g1-walk",
+ "policy": "g1-walk",
+ "robots": 16,
+ "device": "CPU, 32 cores (MuJoCo, 16 robots)",
+ "settle_s": 2.0,
+ "measure_s": 4.0,
+ "passed": false,
+ "failed": [
+  "stand still again"
+ ],
+ "commands": [
+  {
+   "command": "stand still",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    -0.0,
+    0.001,
+    0.001
+   ],
+   "falls": 0,
+   "drift_m_s": 0.001,
+   "feet_down_pct": 100.0,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 100% of the time"
+  },
+  {
+   "command": "forward",
+   "asked": [
+    0.8,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.736,
+    0.001,
+    -0.001
+   ],
+   "falls": 0,
+   "follow_pct": 91.9,
+   "ok": true,
+   "words": "asked +0.80, +0.00 m/s, +0.00 rad/s; does +0.74, +0.00 m/s, -0.00 rad/s: follows 92%"
+  },
+  {
+   "command": "back",
+   "asked": [
+    -0.4,
+    0.0,
+    0.0
+   ],
+   "does": [
+    -0.395,
+    -0.012,
+    -0.009
+   ],
+   "falls": 0,
+   "follow_pct": 96.7,
+   "ok": true,
+   "words": "asked -0.40, +0.00 m/s, +0.00 rad/s; does -0.39, -0.01 m/s, -0.01 rad/s: follows 97%"
+  },
+  {
+   "command": "left",
+   "asked": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "does": [
+    -0.026,
+    0.199,
+    0.023
+   ],
+   "falls": 0,
+   "follow_pct": 77.1,
+   "ok": true,
+   "words": "asked +0.00, +0.25 m/s, +0.00 rad/s; does -0.03, +0.20 m/s, +0.02 rad/s: follows 77%"
+  },
+  {
+   "command": "right",
+   "asked": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "does": [
+    -0.037,
+    -0.225,
+    -0.043
+   ],
+   "falls": 0,
+   "follow_pct": 81.9,
+   "ok": true,
+   "words": "asked +0.00, -0.25 m/s, +0.00 rad/s; does -0.04, -0.22 m/s, -0.04 rad/s: follows 82%"
+  },
+  {
+   "command": "turn left",
+   "asked": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "does": [
+    -0.016,
+    -0.009,
+    0.793
+   ],
+   "falls": 0,
+   "follow_pct": 99.1,
+   "ok": true,
+   "words": "asked +0.00, +0.00 m/s, +0.80 rad/s; does -0.02, -0.01 m/s, +0.79 rad/s: follows 99%"
+  },
+  {
+   "command": "turn right",
+   "asked": [
+    0.0,
+    0.0,
+    -0.8
+   ],
+   "does": [
+    -0.021,
+    0.002,
+    -0.832
+   ],
+   "falls": 0,
+   "follow_pct": 96.0,
+   "ok": true,
+   "words": "asked +0.00, +0.00 m/s, -0.80 rad/s; does -0.02, +0.00 m/s, -0.83 rad/s: follows 96%"
+  },
+  {
+   "command": "forward, turning",
+   "asked": [
+    0.6,
+    0.0,
+    0.5
+   ],
+   "does": [
+    0.571,
+    0.026,
+    0.497
+   ],
+   "falls": 0,
+   "follow_pct": 96.3,
+   "ok": true,
+   "words": "asked +0.60, +0.00 m/s, +0.50 rad/s; does +0.57, +0.03 m/s, +0.50 rad/s: follows 96%"
+  },
+  {
+   "command": "stand still again",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    -0.036,
+    0.011,
+    -0.013
+   ],
+   "falls": 0,
+   "drift_m_s": 0.038,
+   "feet_down_pct": 4.1,
+   "ok": false,
+   "words": "drifts 0.04 m/s, both feet down 4% of the time"
+  }
+ ]
+}

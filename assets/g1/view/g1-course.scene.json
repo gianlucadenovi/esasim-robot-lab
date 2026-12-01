@@ -1,0 +1,232 @@
+{
+ "format": "esasim.scene/2",
+ "title": "g1-course",
+ "units": "m",
+ "up": "z",
+ "data": {
+  "smooth": 0.2,
+  "delay": 0.6
+ },
+ "environment": {
+  "sky": "studio",
+  "ground": {
+   "type": "checker",
+   "size": 80,
+   "tile": 0.5,
+   "reflect": 0.3
+  }
+ },
+ "lights": [
+  {
+   "type": "sun",
+   "intensity": 3,
+   "shadows": true
+  }
+ ],
+ "models": [
+  {
+   "each": "@robots.list",
+   "id": "robot-{@item.id}",
+   "model": "unitree_g1.robot.json",
+   "position": "@item.pos",
+   "quat": "@item.quat",
+   "joints": "@item.q",
+   "angle_units": "rad"
+  },
+  {
+   "id": "prop-0",
+   "position": [
+    1.8,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "speed-bump_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-1",
+   "position": [
+    3.6,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "rough-tiles-patch_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-2",
+   "position": [
+    7.3,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "ramp-bridge-up-flat-down_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-3",
+   "position": [
+    10.5,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "hurdle-10-cm_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-4",
+   "position": [
+    13.2,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "stairs-bridge-up-over-down_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-5",
+   "position": [
+    16.6,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "kerb-15-cm_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-6",
+   "position": [
+    19.0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "stepping-stones-6_413536033.glb",
+   "scale": 1.0
+  },
+  {
+   "id": "prop-7",
+   "position": [
+    23.0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "model": "stairs-pyramid-up-down_413536033.glb",
+   "scale": 1.0
+  }
+ ],
+ "cameras": [
+  {
+   "id": "overview",
+   "type": "orbit",
+   "position": [
+    5.75,
+    -4.75,
+    3.1
+   ],
+   "look_at": [
+    1.25,
+    1.25,
+    0.4
+   ]
+  },
+  {
+   "id": "follow",
+   "type": "follow",
+   "target": "robot-0",
+   "offset": [
+    -3,
+    -2,
+    1.5
+   ],
+   "lag": 0.3
+  },
+  {
+   "id": "side",
+   "type": "orbit",
+   "target": "robot-0",
+   "distance": 4
+  }
+ ],
+ "start": "overview",
+ "overlay": [
+  {
+   "type": "text",
+   "at": "top",
+   "text": "{@status.text}",
+   "visible": "@status.text"
+  },
+  {
+   "type": "tiles",
+   "at": "left",
+   "visible": {
+    "expr": "@train.iteration > 0"
+   },
+   "items": [
+    {
+     "label": "Score",
+     "value": "@train.score",
+     "unit": "%",
+     "format": "0"
+    },
+    {
+     "label": "Success",
+     "value": "@train.success_pct",
+     "unit": "%",
+     "format": "0"
+    },
+    {
+     "label": "Help",
+     "value": "@train.assist_pct",
+     "unit": "%",
+     "format": "0"
+    },
+    {
+     "label": "Steps",
+     "value": "@train.steps_m",
+     "unit": "M",
+     "format": "0.0"
+    }
+   ]
+  }
+ ]
+}

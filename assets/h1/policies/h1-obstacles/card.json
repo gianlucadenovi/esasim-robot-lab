@@ -1,0 +1,262 @@
+{
+  "format": "esasim.policy-card/1",
+  "task": {
+    "name": "h1-obstacles",
+    "description": "Scenario 4 \u00b7 Obstacles: everything before, plus bars to step or jump over and blocks to climb, up to 30 cm.",
+    "digest": "fcc912c8d436"
+  },
+  "robot": {
+    "file": "unitree_h1.xml",
+    "base": "pelvis",
+    "floating_base": true,
+    "mass_kg": 51.62
+  },
+  "control": {
+    "rate_hz": 50.0,
+    "action_type": "joint_position",
+    "action_scale": 0.5,
+    "action_clip": 5.0,
+    "joints": [
+      "torso",
+      "left_shoulder_pitch",
+      "left_shoulder_roll",
+      "left_shoulder_yaw",
+      "left_elbow",
+      "right_shoulder_pitch",
+      "right_shoulder_roll",
+      "right_shoulder_yaw",
+      "right_elbow",
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle"
+    ],
+    "default_pose": [
+      0.0,
+      0.28,
+      0.0,
+      0.0,
+      0.52,
+      0.28,
+      0.0,
+      0.0,
+      0.52,
+      0.0,
+      0.0,
+      -0.28,
+      0.79,
+      -0.52,
+      0.0,
+      0.0,
+      -0.28,
+      0.79,
+      -0.52
+    ],
+    "target": "default_pose + action \u00d7 action_scale: joint position targets, which each motor follows by its PD gains (actuators: kp, kv), within its torque-speed limit"
+  },
+  "inputs": {
+    "size": 260,
+    "layout": [
+      {
+        "term": "base_lin_vel",
+        "size": 3,
+        "noise": 0.1
+      },
+      {
+        "term": "base_ang_vel",
+        "size": 3,
+        "scale": 0.25,
+        "noise": 0.2
+      },
+      {
+        "term": "projected_gravity",
+        "size": 3,
+        "noise": 0.05
+      },
+      {
+        "term": "velocity_command",
+        "size": 3
+      },
+      {
+        "term": "joint_pos",
+        "size": 19,
+        "noise": 0.01,
+        "per": "joint"
+      },
+      {
+        "term": "joint_vel",
+        "size": 19,
+        "scale": 0.05,
+        "noise": 1.5,
+        "per": "joint"
+      },
+      {
+        "term": "last_action",
+        "size": 19,
+        "per": "joint"
+      },
+      {
+        "term": "gait_clock",
+        "size": 4
+      },
+      {
+        "term": "height_scan",
+        "size": 187,
+        "noise": 0.1
+      }
+    ],
+    "normalization": "built into the ONNX network"
+  },
+  "outputs": {
+    "size": 19,
+    "meaning": "one action per joint, in the order of control.joints"
+  },
+  "actuators": [
+    {
+      "group": "hips_yaw_roll",
+      "motor": "unitree-h1-hip",
+      "name": "Unitree H1 hip joint motor",
+      "digest": "17170dad98",
+      "kp": 150,
+      "kv": 5,
+      "peak_nm": 220,
+      "source": "assigned"
+    },
+    {
+      "group": "hips_pitch",
+      "motor": "unitree-h1-hip",
+      "name": "Unitree H1 hip joint motor",
+      "digest": "17170dad98",
+      "kp": 200,
+      "kv": 5,
+      "peak_nm": 220,
+      "source": "assigned"
+    },
+    {
+      "group": "knees",
+      "motor": "unitree-h1-knee",
+      "name": "Unitree M107 (H1 knee)",
+      "digest": "c408352e49",
+      "kp": 200,
+      "kv": 5,
+      "peak_nm": 360,
+      "source": "assigned"
+    },
+    {
+      "group": "torso",
+      "motor": "unitree-h1-hip",
+      "name": "Unitree H1 hip joint motor",
+      "digest": "17170dad98",
+      "kp": 200,
+      "kv": 5,
+      "peak_nm": 220,
+      "source": "assigned"
+    },
+    {
+      "group": "ankles",
+      "motor": "unitree-h1-ankle",
+      "name": "Unitree H1 ankle joint motor",
+      "digest": "b34d901282",
+      "kp": 20,
+      "kv": 4,
+      "peak_nm": 59,
+      "source": "assigned"
+    },
+    {
+      "group": "arms",
+      "motor": "unitree-h1-arm",
+      "name": "Unitree H1 arm joint motor",
+      "digest": "e614f79833",
+      "kp": 40,
+      "kv": 10,
+      "peak_nm": 75,
+      "source": "assigned"
+    }
+  ],
+  "scores": {
+    "score": 32.5,
+    "success_pct": 70.4,
+    "help_pct": 0.0,
+    "measured_on": "training attempts (see Evaluate for held-out conditions)",
+    "motors": {
+      "groups": {
+        "torso": {
+          "motor": "unitree-h1-hip",
+          "peak_torque_nm": 123.7,
+          "peak_torque_pct": 56.2,
+          "peak_speed_rad_s": 16.86,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.01,
+          "power_w": 6.3
+        },
+        "arms": {
+          "motor": "unitree-h1-arm",
+          "peak_torque_nm": 80.6,
+          "peak_torque_pct": 107.4,
+          "peak_speed_rad_s": 10.39,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 2.58,
+          "power_w": 59.0
+        },
+        "hips_yaw_roll": {
+          "motor": "unitree-h1-hip",
+          "peak_torque_nm": 241.8,
+          "peak_torque_pct": 109.9,
+          "peak_speed_rad_s": 21.81,
+          "at_limit_pct": 0.07,
+          "above_continuous_pct": 4.75,
+          "power_w": 78.1
+        },
+        "hips_pitch": {
+          "motor": "unitree-h1-hip",
+          "peak_torque_nm": 241.4,
+          "peak_torque_pct": 109.7,
+          "peak_speed_rad_s": 20.07,
+          "at_limit_pct": 0.07,
+          "above_continuous_pct": 4.11,
+          "power_w": 69.1
+        },
+        "knees": {
+          "motor": "unitree-h1-knee",
+          "peak_torque_nm": 387.6,
+          "peak_torque_pct": 107.7,
+          "peak_speed_rad_s": 31.51,
+          "at_limit_pct": 0.53,
+          "above_continuous_pct": 3.11,
+          "power_w": 191.8
+        },
+        "ankles": {
+          "motor": "unitree-h1-ankle",
+          "peak_torque_nm": 64.9,
+          "peak_torque_pct": 110.0,
+          "peak_speed_rad_s": 33.51,
+          "at_limit_pct": 0.14,
+          "above_continuous_pct": 20.84,
+          "power_w": 22.9
+        }
+      },
+      "power_w": 427.2,
+      "energy_j_per_m": 928.7,
+      "measured_on": "the last seconds of training"
+    }
+  },
+  "training": {
+    "task_digest": "fcc912c8d436",
+    "device": "NVIDIA GeForce RTX 3070 (MuJoCo Warp)",
+    "robots": 4096,
+    "steps_m": 705.5,
+    "minutes": 60.0,
+    "iterations": 1115,
+    "algorithm": "PPO",
+    "seed": 1,
+    "stopped": "time"
+  },
+  "made": "2026-11-29 21:22 UTC",
+  "generator": "EsaSim Robot Lab"
+}

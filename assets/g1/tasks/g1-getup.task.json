@@ -1,0 +1,30 @@
+{
+ "format": "esasim.robot-task/1",
+ "name": "g1-getup",
+ "description": "Getting up: the G1 starts lying on the floor in a pose made by dropping it (on its back, its front, its side, tangled), gets up and stands still with both feet down. Its own policy, separate from walking: when the robot is on the floor, the drive and the tests hand over to it, and back to the walking policy once it stands. At first an upward help on its torso makes getting up possible; the help is taken away as it succeeds. It reads exactly what the walking policy reads.",
+ "robot": {"file": "unitree_g1.xml"},
+ "scene": {"timestep": 0.004, "friction": 1.0},
+ "actions": {"type": "joint_position", "clip": 5.0},
+ "commands": {"lin_x": [0, 0], "lin_y": [0, 0], "ang_z": [0, 0], "resample_s": [10, 10], "still_share": 1.0},
+ "observations": "profile",
+ "conditions": {"standing": {"term": "body_up", "params": {"min_height": 0.62, "upright_body": "torso_link", "min_upright": 0.85}}},
+ "rewards": [
+  {"name": "height", "term": "height_progress", "weight": 3.0, "params": {"low": 0.15, "high": 0.72}},
+  {"term": "upright", "weight": 2.0, "params": {"body": "torso_link", "power": 2}},
+  {"name": "pose", "term": "default_pose", "weight": 2.0, "params": {"sigma": 2.0}, "when": "standing"},
+  {"name": "feet_down", "term": "idle_feet_down", "weight": 1.0, "params": {"bodies": "@feet"}, "when": "standing"},
+  {"term": "still", "weight": 1.0, "params": {"sigma": 0.1}, "when": "standing"},
+  {"term": "action_rate", "weight": -0.01},
+  {"term": "joint_vel_l2", "weight": -0.0001},
+  {"term": "joint_limits", "weight": -1.0}
+ ],
+ "terminations": [{"term": "time_out", "seconds": 10}],
+ "events": {"startup": [{"term": "pose_bank_from_drops", "params": {"rounds": 3, "height": [1.0, 1.2], "keep_below": 0.45}}],
+            "reset": [{"term": "from_pose_bank", "params": {"default_share": 0.12}}, {"term": "random_yaw"}, {"term": "random_xy", "params": {"range": 0.5}}],
+            "interval": []},
+ "curriculum_terms": [{"term": "lift_assist", "params": {"body": "torso_link", "start": 0.8, "below_height": 0.7, "step": 0.05, "promote_at": 0.6}}],
+ "success": {"condition": "standing", "hold_s": 0.5},
+ "training": {"preset": "standup", "backend": "auto", "minutes": 90},
+ "evaluation": {"episodes": 200, "seed": 1000},
+ "credits": "Unitree G1 (BSD-3-Clause, Unitree Robotics): meshes from MuJoCo Menagerie, physics after MuJoCo Playground's G1 (Apache-2.0). The lying poses made by dropping the robot, and the help taken away as it learns, after the Humanoid training project's Learn to stand up."
+}

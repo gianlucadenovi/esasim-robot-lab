@@ -1,0 +1,33 @@
+{
+ "format": "esasim.actuator/1",
+ "id": "unitree-h1-ankle",
+ "name": "Unitree H1 ankle joint motor",
+ "maker": "Unitree",
+ "type": "electric, geared (PMSM)",
+ "torque": {
+  "peak_nm": 59,
+  "continuous_nm": 25
+ },
+ "speed": {
+  "full_torque_rad_s": 15,
+  "no_load_rad_s": 30
+ },
+ "rotor_inertia_kgm2": 0.01,
+ "friction_nm": 0.3,
+ "damping_nms": 0.1,
+ "delay_ms": 2,
+ "variation": {
+  "strength_pct": 10,
+  "kp_pct": 10,
+  "kd_pct": 10,
+  "delay_ms": [
+   0,
+   6
+  ]
+ },
+ "source": {
+  "kind": "assigned",
+  "note": "Peak torque: ankle, about 59 N·m, from Unitree's H1 specifications (unitree.com/h1). Every other value is assigned (typical of this class of motor), to be replaced when its datasheet is imported.",
+  "url": "https://www.unitree.com/h1"
+ }
+}

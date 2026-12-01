@@ -1,0 +1,399 @@
+{
+ "format": "esasim.robot-directions/1",
+ "task": "g1-stairs-park",
+ "policy": "g1-obstacles-park",
+ "robots": 16,
+ "device": "CPU, 32 cores (MuJoCo, 16 robots)",
+ "settle_s": 2.0,
+ "measure_s": 4.0,
+ "passed": false,
+ "failed": [
+  "stop after forward",
+  "left"
+ ],
+ "commands": [
+  {
+   "command": "stand still",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.0,
+    -0.0,
+    0.002
+   ],
+   "falls": 0,
+   "drift_m_s": 0.0,
+   "feet_down_pct": 100.0,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 100% of the time"
+  },
+  {
+   "command": "forward",
+   "asked": [
+    0.8,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.732,
+    -0.006,
+    -0.027
+   ],
+   "falls": 0,
+   "follow_pct": 91.5,
+   "ok": true,
+   "words": "asked +0.80, +0.00 m/s, +0.00 rad/s; does +0.73, -0.01 m/s, -0.03 rad/s: follows 91%"
+  },
+  {
+   "command": "stop after forward",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.01,
+    -0.001,
+    -0.002
+   ],
+   "falls": 11,
+   "drift_m_s": 0.01,
+   "feet_down_pct": 87.3,
+   "ok": false,
+   "words": "drifts 0.01 m/s, both feet down 87% of the time; 11 falls (stairs-wide-shallow 3, kerb-15-cm 3, step-block-20-cm 3, step-block-10-cm 1, speed-bump 1)",
+   "fell": [
+    {
+     "x": 4.08,
+     "y": -2.48,
+     "z": 0.33,
+     "after_s": 0.3,
+     "near": "stairs-wide-shallow",
+     "near_m": 0.41
+    },
+    {
+     "x": 4.75,
+     "y": 0.69,
+     "z": 0.31,
+     "after_s": 0.56,
+     "near": "kerb-15-cm",
+     "near_m": 0.91
+    },
+    {
+     "x": 4.47,
+     "y": -1.98,
+     "z": 0.35,
+     "after_s": 0.62,
+     "near": "stairs-wide-shallow",
+     "near_m": 1.03
+    },
+    {
+     "x": -3.88,
+     "y": -2.69,
+     "z": 0.35,
+     "after_s": 0.72,
+     "near": "step-block-20-cm",
+     "near_m": 0.44
+    },
+    {
+     "x": -3.48,
+     "y": -2.85,
+     "z": 0.34,
+     "after_s": 0.74,
+     "near": "step-block-20-cm",
+     "near_m": 0.32
+    },
+    {
+     "x": 4.51,
+     "y": -1.53,
+     "z": 0.3,
+     "after_s": 0.78,
+     "near": "stairs-wide-shallow",
+     "near_m": 1.46
+    },
+    {
+     "x": -4.37,
+     "y": -2.51,
+     "z": 0.31,
+     "after_s": 0.82,
+     "near": "step-block-20-cm",
+     "near_m": 0.89
+    },
+    {
+     "x": 4.53,
+     "y": 0.78,
+     "z": 0.33,
+     "after_s": 0.88,
+     "near": "kerb-15-cm",
+     "near_m": 0.87
+    },
+    {
+     "x": 4.64,
+     "y": 1.06,
+     "z": 0.33,
+     "after_s": 1.26,
+     "near": "kerb-15-cm",
+     "near_m": 1.17
+    },
+    {
+     "x": -2.67,
+     "y": 3.99,
+     "z": 0.31,
+     "after_s": 1.32,
+     "near": "step-block-10-cm",
+     "near_m": 1.34
+    },
+    {
+     "x": 0.57,
+     "y": 4.96,
+     "z": 0.35,
+     "after_s": 2.42,
+     "near": "speed-bump",
+     "near_m": 1.22
+    }
+   ]
+  },
+  {
+   "command": "back",
+   "asked": [
+    -0.4,
+    0.0,
+    0.0
+   ],
+   "does": [
+    -0.369,
+    -0.003,
+    -0.008
+   ],
+   "falls": 1,
+   "follow_pct": 92.2,
+   "ok": true,
+   "words": "asked -0.40, +0.00 m/s, +0.00 rad/s; does -0.37, -0.00 m/s, -0.01 rad/s: follows 92%; 1 fall (speed-bump 1)",
+   "fell": [
+    {
+     "x": 1.11,
+     "y": 5.19,
+     "z": 0.31,
+     "after_s": 2.5,
+     "near": "speed-bump",
+     "near_m": 1.24
+    }
+   ]
+  },
+  {
+   "command": "stop after back",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.003,
+    0.002,
+    -0.0
+   ],
+   "falls": 0,
+   "drift_m_s": 0.004,
+   "feet_down_pct": 87.5,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 88% of the time"
+  },
+  {
+   "command": "left",
+   "asked": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "does": [
+    -0.063,
+    0.134,
+    -0.006
+   ],
+   "falls": 0,
+   "follow_pct": 47.0,
+   "ok": false,
+   "words": "asked +0.00, +0.25 m/s, +0.00 rad/s; does -0.06, +0.13 m/s, -0.01 rad/s: follows 47%"
+  },
+  {
+   "command": "stop after left",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.003,
+    0.002,
+    -0.002
+   ],
+   "falls": 0,
+   "drift_m_s": 0.003,
+   "feet_down_pct": 87.5,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 88% of the time"
+  },
+  {
+   "command": "right",
+   "asked": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "does": [
+    -0.028,
+    -0.186,
+    -0.015
+   ],
+   "falls": 0,
+   "follow_pct": 72.1,
+   "ok": true,
+   "words": "asked +0.00, -0.25 m/s, +0.00 rad/s; does -0.03, -0.19 m/s, -0.01 rad/s: follows 72%"
+  },
+  {
+   "command": "stop after right",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.001,
+    0.001,
+    0.003
+   ],
+   "falls": 0,
+   "drift_m_s": 0.002,
+   "feet_down_pct": 87.5,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 88% of the time"
+  },
+  {
+   "command": "turn left",
+   "asked": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "does": [
+    -0.031,
+    -0.014,
+    0.659
+   ],
+   "falls": 1,
+   "follow_pct": 82.3,
+   "ok": true,
+   "words": "asked +0.00, +0.00 m/s, +0.80 rad/s; does -0.03, -0.01 m/s, +0.66 rad/s: follows 82%; 1 fall (step-block-20-cm 1)",
+   "fell": [
+    {
+     "x": -3.0,
+     "y": -2.98,
+     "z": 0.33,
+     "after_s": 4.12,
+     "near": "step-block-20-cm",
+     "near_m": 0.66
+    }
+   ]
+  },
+  {
+   "command": "stop after turn left",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.002,
+    0.002,
+    -0.001
+   ],
+   "falls": 0,
+   "drift_m_s": 0.003,
+   "feet_down_pct": 87.5,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 88% of the time"
+  },
+  {
+   "command": "turn right",
+   "asked": [
+    0.0,
+    0.0,
+    -0.8
+   ],
+   "does": [
+    -0.042,
+    -0.036,
+    -0.72
+   ],
+   "falls": 1,
+   "follow_pct": 90.0,
+   "ok": true,
+   "words": "asked +0.00, +0.00 m/s, -0.80 rad/s; does -0.04, -0.04 m/s, -0.72 rad/s: follows 90%; 1 fall (stairs-3-steps-concrete 1)",
+   "fell": [
+    {
+     "x": -0.83,
+     "y": -4.37,
+     "z": 0.35,
+     "after_s": 5.38,
+     "near": "stairs-3-steps-concrete",
+     "near_m": 0.56
+    }
+   ]
+  },
+  {
+   "command": "stop after turn right",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.003,
+    0.002,
+    0.0
+   ],
+   "falls": 0,
+   "drift_m_s": 0.003,
+   "feet_down_pct": 93.8,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 94% of the time"
+  },
+  {
+   "command": "forward, turning",
+   "asked": [
+    0.6,
+    0.0,
+    0.5
+   ],
+   "does": [
+    0.544,
+    0.034,
+    0.487
+   ],
+   "falls": 0,
+   "follow_pct": 92.9,
+   "ok": true,
+   "words": "asked +0.60, +0.00 m/s, +0.50 rad/s; does +0.54, +0.03 m/s, +0.49 rad/s: follows 93%"
+  },
+  {
+   "command": "stop after forward, turning",
+   "asked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "does": [
+    0.002,
+    0.002,
+    -0.001
+   ],
+   "falls": 0,
+   "drift_m_s": 0.003,
+   "feet_down_pct": 93.8,
+   "ok": true,
+   "words": "drifts 0.00 m/s, both feet down 94% of the time"
+  }
+ ]
+}
