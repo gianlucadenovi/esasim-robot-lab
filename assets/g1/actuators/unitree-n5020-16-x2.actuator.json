@@ -1,0 +1,33 @@
+{
+ "format": "esasim.actuator/1",
+ "id": "unitree-n5020-16-x2",
+ "name": "Two Unitree N5020-16 in a parallel linkage (G1 ankles, waist roll and pitch)",
+ "maker": "Unitree",
+ "type": "electric, geared (low-inertia inner-rotor PMSM, planetary)",
+ "torque": {
+  "peak_nm": 50
+ },
+ "speed": {
+  "full_torque_rad_s": 30.86,
+  "no_load_rad_s": 40.13
+ },
+ "rotor_inertia_kgm2": 0.00721945,
+ "friction_nm": 1.2,
+ "damping_nms": 0.12,
+ "delay_ms": 2,
+ "variation": {
+  "strength_pct": 10,
+  "kp_pct": 10,
+  "kd_pct": 10,
+  "delay_ms": [
+   0,
+   6
+  ]
+ },
+ "used_in": "left/right ankle pitch and roll, waist roll, waist pitch",
+ "source": {
+  "kind": "published",
+  "note": "Two N5020-16 motors drive each of these joints through a parallel linkage: about twice one motor's torque, inertia and friction. Peak torque 50 N·m is the effort limit of Unitree's G1 29-DOF rev 1.0 description (Unitree's 23-DOF training setup uses 35 N·m for the ankles). Speeds and per-motor values: Unitree's actuator models in unitree_rl_lab; the linkage's own losses are not modelled.",
+  "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+ }
+}

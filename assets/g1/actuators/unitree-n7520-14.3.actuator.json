@@ -1,0 +1,33 @@
+{
+ "format": "esasim.actuator/1",
+ "id": "unitree-n7520-14.3",
+ "name": "Unitree N7520-14.3 (G1 hip pitch and yaw, waist yaw)",
+ "maker": "Unitree",
+ "type": "electric, geared (low-inertia inner-rotor PMSM, planetary)",
+ "torque": {
+  "peak_nm": 88
+ },
+ "speed": {
+  "full_torque_rad_s": 22.63,
+  "no_load_rad_s": 35.52
+ },
+ "rotor_inertia_kgm2": 0.01017752,
+ "friction_nm": 1.6,
+ "damping_nms": 0.16,
+ "delay_ms": 2,
+ "variation": {
+  "strength_pct": 10,
+  "kp_pct": 10,
+  "kd_pct": 10,
+  "delay_ms": [
+   0,
+   6
+  ]
+ },
+ "used_in": "left/right hip pitch, left/right hip yaw, waist yaw",
+ "source": {
+  "kind": "published",
+  "note": "Peak torque: the joint's effort limit in Unitree's G1 29-DOF rev 1.0 robot description (also in MuJoCo Menagerie's G1). Torque-speed corners (full torque up to 22.63 rad/s, none left at 35.52 rad/s), reflected rotor inertia (armature) and friction (static 1.6 N·m, viscous 0.16 N·m·s/rad): Unitree's own actuator models in unitree_rl_lab (unitree_actuators.py). Continuous torque is not published.",
+  "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+ }
+}

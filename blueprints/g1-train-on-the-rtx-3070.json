@@ -1,0 +1,116 @@
+{
+    "esasim": {
+        "kind": "blueprint",
+        "flow_id": 148
+    },
+    "name": "G1 · Train on the RTX 3070",
+    "description": "The G1's scenarios trained in order on one worker (the RTX 3070), from a new policy; results kept in the g1 folder, where the G1 dashboard shows them.",
+    "published_version": 1,
+    "updated": "2026-11-30 10:49:34",
+    "graph": {
+        "nodes": [
+            {
+                "id": "lib",
+                "type": "project-assets",
+                "x": -100,
+                "y": 163,
+                "params": {
+                    "files": "lib/*.py"
+                },
+                "title": "Robot Lab library"
+            },
+            {
+                "id": "g1",
+                "type": "project-assets",
+                "x": -100,
+                "y": 440,
+                "params": {
+                    "files": "g1/tasks/*.task.json, g1/robots/*/*, g1/actuators/*.actuator.json, g1/models/*, g1/policies/*/*.policy.pt, *_413536033.prop.json"
+                },
+                "title": "The G1 folder: scenarios, robot and profile, models, policies, the marketplace o"
+            },
+            {
+                "id": "setup",
+                "type": "ws-robot-lab-setup",
+                "x": 340,
+                "y": 300,
+                "params": {
+                    "action": "Train",
+                    "scenarios": "g1-stand, g1-walk, g1-stairs-slopes, g1-obstacles, g1-course",
+                    "train": "g1-walk, g1-stairs-slopes, g1-obstacles, g1-course",
+                    "after": "",
+                    "start": "Start over",
+                    "minutes": 0,
+                    "backend": "NVIDIA",
+                    "sensors": "warn",
+                    "show": 3
+                },
+                "title": "Train the G1, in order",
+                "keep": {
+                    "folder": "g1",
+                    "ports": [
+                        "out"
+                    ]
+                }
+            },
+            {
+                "id": "scene3d",
+                "type": "scene-3d",
+                "x": 760,
+                "y": 300,
+                "params": {
+                    "scene": "g1/view/g1-walk.scene.json",
+                    "quality": "high",
+                    "overlay": true
+                },
+                "title": "Scene and robots"
+            }
+        ],
+        "edges": [
+            {
+                "id": "lib.files>setup.files",
+                "from": {
+                    "node": "lib",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "g1.files>setup.files",
+                "from": {
+                    "node": "g1",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "setup.telemetry>scene3d.data",
+                "from": {
+                    "node": "setup",
+                    "port": "telemetry"
+                },
+                "to": {
+                    "node": "scene3d",
+                    "port": "data"
+                }
+            }
+        ],
+        "notes": [],
+        "dash": {
+            "items": {
+                "scene3d": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 12,
+                    "h": 12
+                }
+            }
+        }
+    }
+}

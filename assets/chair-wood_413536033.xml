@@ -1,0 +1,17 @@
+<mujoco model="chair-wood">
+  <!-- Wooden chair · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="chair-wood" pos="0 0 0">
+      <freejoint name="chair-wood_free"/>
+      <geom name="chair-wood_0" pos="-0.19 -0.19 0.225" type="box" size="0.02 0.02 0.225" mass="0.2495" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_1" pos="-0.19 0.19 0.225" type="box" size="0.02 0.02 0.225" mass="0.2495" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_2" pos="0.19 -0.19 0.225" type="box" size="0.02 0.02 0.225" mass="0.2495" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_3" pos="0.19 0.19 0.225" type="box" size="0.02 0.02 0.225" mass="0.2495" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_4" pos="0 0 0.47" type="box" size="0.22 0.22 0.02" mass="2.6837" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_5" pos="-0.2 -0.19 0.7" type="box" size="0.02 0.02 0.24" mass="0.2661" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_6" pos="-0.2 0.19 0.7" type="box" size="0.02 0.02 0.24" mass="0.2661" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-wood_7" pos="-0.2 0 0.83" type="box" size="0.015 0.21 0.09" mass="0.786" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

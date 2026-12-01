@@ -1,0 +1,143 @@
+{
+ "format": "esasim.prop/1",
+ "name": "bench-park",
+ "title": "Bench",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.4,
+  1.6,
+  0.465
+ ],
+ "bounds": [
+  [
+   -0.2,
+   -0.8,
+   0.0
+  ],
+  [
+   0.2,
+   0.8,
+   0.465
+  ]
+ ],
+ "fixed": true,
+ "model": "bench-park_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 45.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.2373
+  ],
+  "inertia_kgm2": [
+   18.73584,
+   18.40216,
+   1.33276
+  ],
+  "inertia_frame_quat": [
+   0.70711,
+   0.70711,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "pine",
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.44
+   ],
+   "half_size": [
+    0.2,
+    0.8,
+    0.025
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.3455,
+   "density": 167.05
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.65,
+    0.21
+   ],
+   "half_size": [
+    0.18,
+    0.025,
+    0.21
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 19.8272,
+   "density": 2622.65
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.65,
+    0.21
+   ],
+   "half_size": [
+    0.18,
+    0.025,
+    0.21
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 19.8272,
+   "density": 2622.65
+  }
+ ],
+ "uses": "Sitting, or stepping up on a 45 cm surface.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

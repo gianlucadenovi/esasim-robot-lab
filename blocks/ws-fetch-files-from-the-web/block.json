@@ -1,0 +1,42 @@
+{
+    "id": "ws-fetch-files-from-the-web",
+    "version": "1",
+    "name": "Fetch files from the web",
+    "category": "Data",
+    "icon": "upload",
+    "side": "backend",
+    "customizable": true,
+    "summary": "Downloads files from URLs (one per line, or a base URL and file names) onto its output, for a project's assets or another block.",
+    "help": "Base URL + Files: each name is fetched from the base URL (a GitHub raw folder, say). Or leave Base URL empty and give full URLs, one per line. Keep the output in a project folder (the node's keep) to put the files in the assets.",
+    "inputs": [],
+    "outputs": [
+        {
+            "id": "files",
+            "label": "Files",
+            "type": "files",
+            "help": "The fetched files"
+        }
+    ],
+    "params": [
+        {
+            "key": "base",
+            "label": "Base URL",
+            "type": "text",
+            "default": "",
+            "help": "A folder on the web; the names in Files are added to it"
+        },
+        {
+            "key": "files",
+            "label": "Files",
+            "type": "textarea",
+            "default": "",
+            "help": "One per line: a name (with Base URL) or a full URL"
+        }
+    ],
+    "hardware": [
+        "cpu"
+    ],
+    "esasim": {
+        "version": 1
+    }
+}

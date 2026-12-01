@@ -1,0 +1,212 @@
+{
+ "format": "esasim.prop/1",
+ "name": "cinder-blocks-row",
+ "title": "Cinder blocks \u00b7 a row of 5",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.266,
+  2.221,
+  0.2
+ ],
+ "bounds": [
+  [
+   -0.133,
+   -1.11,
+   0.0
+  ],
+  [
+   0.133,
+   1.11,
+   0.2
+  ]
+ ],
+ "fixed": true,
+ "model": "cinder-blocks-row_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 184.0,
+  "center_of_mass": [
+   0.0055,
+   0.003,
+   0.1
+  ],
+  "inertia_kgm2": [
+   77.60433,
+   77.56328,
+   1.26771
+  ],
+  "inertia_frame_quat": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.0025,
+    -0.897,
+    0.1
+   ],
+   "half_size": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "euler": [
+    0,
+    0,
+    -0.16
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0175,
+    -0.447,
+    0.1
+   ],
+   "half_size": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.0025,
+    0.003,
+    0.1
+   ],
+   "half_size": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "euler": [
+    0,
+    0,
+    0.16
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0175,
+    0.453,
+    0.1
+   ],
+   "half_size": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "euler": [
+    0,
+    0,
+    -0.08
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.0025,
+    0.903,
+    0.1
+   ],
+   "half_size": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "euler": [
+    0,
+    0,
+    0.08
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  }
+ ],
+ "uses": "A low wall with gaps: step over or between.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

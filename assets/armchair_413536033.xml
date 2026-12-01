@@ -1,0 +1,13 @@
+<mujoco model="armchair">
+  <!-- Armchair · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="armchair" pos="0 0 0">
+      <freejoint name="armchair_free"/>
+      <geom name="armchair_0" pos="0.03 0 0.22" type="box" size="0.4 0.3 0.22" mass="13.1894" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="armchair_1" pos="-0.34 0 0.62" type="box" size="0.09 0.4 0.23" mass="4.1367" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="armchair_2" pos="0.03 -0.36 0.32" type="box" size="0.4 0.06 0.32" mass="3.8369" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="armchair_3" pos="0.03 0.36 0.32" type="box" size="0.4 0.06 0.32" mass="3.8369" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

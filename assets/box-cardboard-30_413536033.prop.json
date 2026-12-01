@@ -1,0 +1,92 @@
+{
+ "format": "esasim.prop/1",
+ "name": "box-cardboard-30",
+ "title": "Cardboard box \u00b7 30 cm",
+ "category": "Boxes",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.3,
+  0.3,
+  0.302
+ ],
+ "bounds": [
+  [
+   -0.15,
+   -0.15,
+   0.0
+  ],
+  [
+   0.15,
+   0.15,
+   0.302
+  ]
+ ],
+ "fixed": false,
+ "model": "box-cardboard-30_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 2.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.15
+  ],
+  "inertia_kgm2": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "cardboard"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "material": "cardboard",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.03,
+    1.0
+   ],
+   "mass_kg": 2.0,
+   "density": 74.07
+  }
+ ],
+ "uses": "Picking up and carrying a light box with two hands.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

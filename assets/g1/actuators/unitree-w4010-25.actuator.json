@@ -1,0 +1,33 @@
+{
+ "format": "esasim.actuator/1",
+ "id": "unitree-w4010-25",
+ "name": "Unitree W4010-25 (G1 wrist pitch and yaw)",
+ "maker": "Unitree",
+ "type": "electric, geared (low-inertia inner-rotor PMSM, planetary)",
+ "torque": {
+  "peak_nm": 5
+ },
+ "speed": {
+  "full_torque_rad_s": 15.3,
+  "no_load_rad_s": 24.76
+ },
+ "rotor_inertia_kgm2": 0.00425,
+ "friction_nm": 0.6,
+ "damping_nms": 0.06,
+ "delay_ms": 2,
+ "variation": {
+  "strength_pct": 10,
+  "kp_pct": 10,
+  "kd_pct": 10,
+  "delay_ms": [
+   0,
+   6
+  ]
+ },
+ "used_in": "wrist pitch and yaw (both arms)",
+ "source": {
+  "kind": "published",
+  "note": "Peak torque: the joint's effort limit in Unitree's G1 29-DOF rev 1.0 robot description (also in MuJoCo Menagerie's G1). Torque-speed corners (full torque up to 15.3 rad/s, none left at 24.76 rad/s), reflected rotor inertia (armature) and friction (static 0.6 N·m, viscous 0.06 N·m·s/rad): Unitree's own actuator models in unitree_rl_lab (unitree_actuators.py). Continuous torque is not published.",
+  "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+ }
+}

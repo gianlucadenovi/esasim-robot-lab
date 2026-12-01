@@ -1,0 +1,11 @@
+<mujoco model="bucket">
+  <!-- Bucket · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="bucket" pos="0 0 0">
+      <freejoint name="bucket_free"/>
+      <geom name="bucket_0" pos="0 0 0.005" type="cylinder" size="0.12 0.005" mass="0.0172" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="bucket_1" pos="0 0 0.145" type="cylinder" size="0.1225 0.135" mass="0.4828" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

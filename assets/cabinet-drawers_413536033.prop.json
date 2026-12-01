@@ -1,0 +1,92 @@
+{
+ "format": "esasim.prop/1",
+ "name": "cabinet-drawers",
+ "title": "Chest of drawers",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.475,
+  0.8,
+  0.9
+ ],
+ "bounds": [
+  [
+   -0.237,
+   -0.4,
+   0.0
+  ],
+  [
+   0.237,
+   0.4,
+   0.9
+  ]
+ ],
+ "fixed": false,
+ "model": "cabinet-drawers_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 35.0,
+  "center_of_mass": [
+   -0.0125,
+   0.0,
+   0.45
+  ],
+  "inertia_kgm2": [
+   4.22917,
+   2.95313,
+   2.45729
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "laminated wood"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.0125,
+    0.0,
+    0.45
+   ],
+   "half_size": [
+    0.225,
+    0.4,
+    0.45
+   ],
+   "material": "laminated wood",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 35.0,
+   "density": 108.02
+  }
+ ],
+ "uses": "A surface at hip height; handles to reach.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

@@ -1,0 +1,89 @@
+{
+ "format": "esasim.prop/1",
+ "name": "barrel-drum",
+ "title": "Steel drum",
+ "category": "Boxes",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.59,
+  0.59,
+  0.88
+ ],
+ "bounds": [
+  [
+   -0.295,
+   -0.295,
+   0.0
+  ],
+  [
+   0.295,
+   0.295,
+   0.88
+  ]
+ ],
+ "fixed": false,
+ "model": "barrel-drum_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 20.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.44
+  ],
+  "inertia_kgm2": [
+   1.71117,
+   1.71117,
+   0.841
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "painted steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.44
+   ],
+   "radius": 0.29,
+   "half_height": 0.44,
+   "material": "painted steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 20.0,
+   "density": 86.02
+  }
+ ],
+ "uses": "A heavy round object: tip, roll or walk around.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

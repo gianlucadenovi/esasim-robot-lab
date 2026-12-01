@@ -1,0 +1,396 @@
+{
+ "format": "esasim.prop/1",
+ "name": "chair-office",
+ "title": "Office chair",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.611,
+  0.64,
+  1.03
+ ],
+ "bounds": [
+  [
+   -0.305,
+   -0.32,
+   0.0
+  ],
+  [
+   0.305,
+   0.32,
+   1.03
+  ]
+ ],
+ "fixed": false,
+ "model": "chair-office_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 12.0,
+  "center_of_mass": [
+   -0.0759,
+   -0.0,
+   0.3727
+  ],
+  "inertia_kgm2": [
+   1.07849,
+   1.06755,
+   0.28829
+  ],
+  "inertia_frame_quat": [
+   0.98842,
+   -0.0,
+   -0.15172,
+   0.0
+  ],
+  "materials": [
+   "polypropylene",
+   "steel",
+   "upholstery"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.1304,
+    0.0,
+    0.05
+   ],
+   "half_size": [
+    0.16,
+    0.025,
+    0.02
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4253,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.2804,
+    0.0,
+    0.025
+   ],
+   "radius": 0.025,
+   "half_height": 0.025,
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0652,
+   "density": 664.58
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0198,
+    0.1522,
+    0.05
+   ],
+   "half_size": [
+    0.16,
+    0.025,
+    0.02
+   ],
+   "euler": [
+    0,
+    0,
+    1.25664
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4253,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0662,
+    0.2948,
+    0.025
+   ],
+   "radius": 0.025,
+   "half_height": 0.025,
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0652,
+   "density": 664.58
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.159,
+    0.094,
+    0.05
+   ],
+   "half_size": [
+    0.16,
+    0.025,
+    0.02
+   ],
+   "euler": [
+    0,
+    0,
+    2.51327
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4253,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    -0.2804,
+    0.1822,
+    0.025
+   ],
+   "radius": 0.025,
+   "half_height": 0.025,
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0652,
+   "density": 664.58
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.159,
+    -0.094,
+    0.05
+   ],
+   "half_size": [
+    0.16,
+    0.025,
+    0.02
+   ],
+   "euler": [
+    0,
+    0,
+    3.76991
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4253,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    -0.2804,
+    -0.1822,
+    0.025
+   ],
+   "radius": 0.025,
+   "half_height": 0.025,
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0652,
+   "density": 664.58
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0198,
+    -0.1522,
+    0.05
+   ],
+   "half_size": [
+    0.16,
+    0.025,
+    0.02
+   ],
+   "euler": [
+    0,
+    0,
+    5.02655
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4253,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0662,
+    -0.2948,
+    0.025
+   ],
+   "radius": 0.025,
+   "half_height": 0.025,
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0652,
+   "density": 664.58
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    -0.0296,
+    0.0,
+    0.26
+   ],
+   "radius": 0.025,
+   "half_height": 0.2,
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.313,
+   "density": 5491.52
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.0296,
+    0.0,
+    0.48
+   ],
+   "half_size": [
+    0.24,
+    0.24,
+    0.035
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 2.8206,
+   "density": 174.89
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2596,
+    0.0,
+    0.78
+   ],
+   "half_size": [
+    0.03,
+    0.23,
+    0.25
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 2.4135,
+   "density": 174.89
+  }
+ ],
+ "uses": "A light chair that moves when touched.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

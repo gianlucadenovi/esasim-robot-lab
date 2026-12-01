@@ -1,0 +1,14 @@
+<mujoco model="crate-plastic">
+  <!-- Plastic crate · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="crate-plastic" pos="0 0 0">
+      <freejoint name="crate-plastic_free"/>
+      <geom name="crate-plastic_0" pos="0 0 0.01" type="box" size="0.3 0.2 0.01" mass="0.5294" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="crate-plastic_1" pos="0.29 0 0.15" type="box" size="0.01 0.2 0.15" mass="0.2647" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="crate-plastic_2" pos="-0.29 0 0.15" type="box" size="0.01 0.2 0.15" mass="0.2647" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="crate-plastic_3" pos="0 0.19 0.15" type="box" size="0.28 0.01 0.15" mass="0.3706" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="crate-plastic_4" pos="0 -0.19 0.15" type="box" size="0.28 0.01 0.15" mass="0.3706" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

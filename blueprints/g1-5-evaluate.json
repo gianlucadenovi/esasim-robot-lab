@@ -1,0 +1,158 @@
+{
+    "esasim": {
+        "kind": "blueprint",
+        "flow_id": 145
+    },
+    "name": "G1 · 5 · Evaluate",
+    "description": "Scores the G1 Walk policy on unseen seeds, without exploration noise: success, speed tracking and the gait (steps a second, feet taking turns, sliding).",
+    "published_version": 1,
+    "updated": "2026-11-30 02:16:44",
+    "graph": {
+        "nodes": [
+            {
+                "id": "assets",
+                "type": "project-assets",
+                "x": -140,
+                "y": 80,
+                "params": {
+                    "files": "lib/*.py, g1/robots/unitree_g1/*, g1/tasks/*.task.json"
+                },
+                "title": "Library, robot and scenarios"
+            },
+            {
+                "id": "policy",
+                "type": "project-assets",
+                "x": -140,
+                "y": 260,
+                "params": {
+                    "files": "g1/policies/g1-walk/g1-walk.policy.pt"
+                },
+                "title": "The policy (Walk)"
+            },
+            {
+                "id": "evaluate",
+                "type": "ws-robot-lab-evaluate",
+                "x": 320,
+                "y": 160,
+                "params": {
+                    "task": "g1-walk",
+                    "episodes": 400,
+                    "seed": 1000,
+                    "environments": 0,
+                    "show": 3,
+                    "backend": "Auto",
+                    "with_help": false
+                },
+                "title": "Robot Lab · Evaluate"
+            },
+            {
+                "id": "view3d",
+                "type": "scene-3d",
+                "x": 800,
+                "y": 428,
+                "params": {
+                    "scene": "g1/view/g1-walk.scene.json",
+                    "quality": "high",
+                    "overlay": true
+                },
+                "title": "The policy on unseen conditions (scene and robots)"
+            },
+            {
+                "id": "scores",
+                "type": "table-view",
+                "x": 800,
+                "y": -40,
+                "params": [],
+                "title": "Scores"
+            },
+            {
+                "id": "card",
+                "type": "text-view",
+                "x": 800,
+                "y": 200,
+                "params": [],
+                "title": "Policy card"
+            }
+        ],
+        "edges": [
+            {
+                "id": "assets.files>evaluate.files",
+                "from": {
+                    "node": "assets",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "evaluate",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "policy.files>evaluate.policy",
+                "from": {
+                    "node": "policy",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "evaluate",
+                    "port": "policy"
+                }
+            },
+            {
+                "id": "evaluate.telemetry>view3d.data",
+                "from": {
+                    "node": "evaluate",
+                    "port": "telemetry"
+                },
+                "to": {
+                    "node": "view3d",
+                    "port": "data"
+                }
+            },
+            {
+                "id": "evaluate.scores>scores.data",
+                "from": {
+                    "node": "evaluate",
+                    "port": "scores"
+                },
+                "to": {
+                    "node": "scores",
+                    "port": "data"
+                }
+            },
+            {
+                "id": "evaluate.card>card.text",
+                "from": {
+                    "node": "evaluate",
+                    "port": "card"
+                },
+                "to": {
+                    "node": "card",
+                    "port": "text"
+                }
+            }
+        ],
+        "notes": [],
+        "dash": {
+            "items": {
+                "view3d": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 12,
+                    "h": 12
+                },
+                "scores": {
+                    "x": 0,
+                    "y": 12,
+                    "w": 6,
+                    "h": 7
+                },
+                "card": {
+                    "x": 6,
+                    "y": 12,
+                    "w": 6,
+                    "h": 7
+                }
+            }
+        }
+    }
+}

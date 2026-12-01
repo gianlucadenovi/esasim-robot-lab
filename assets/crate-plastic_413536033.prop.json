@@ -1,0 +1,192 @@
+{
+ "format": "esasim.prop/1",
+ "name": "crate-plastic",
+ "title": "Plastic crate",
+ "category": "Boxes",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.6,
+  0.4,
+  0.3
+ ],
+ "bounds": [
+  [
+   -0.3,
+   -0.2,
+   0.0
+  ],
+  [
+   0.3,
+   0.2,
+   0.3
+  ]
+ ],
+ "fixed": false,
+ "model": "crate-plastic_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 1.8,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1088
+  ],
+  "inertia_kgm2": [
+   0.12069,
+   0.09666,
+   0.05777
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "polypropylene"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "half_size": [
+    0.3,
+    0.2,
+    0.01
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.5294,
+   "density": 110.29
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.29,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.01,
+    0.2,
+    0.15
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2647,
+   "density": 110.29
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.29,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.01,
+    0.2,
+    0.15
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2647,
+   "density": 110.29
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.19,
+    0.15
+   ],
+   "half_size": [
+    0.28,
+    0.01,
+    0.15
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3706,
+   "density": 110.29
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.19,
+    0.15
+   ],
+   "half_size": [
+    0.28,
+    0.01,
+    0.15
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3706,
+   "density": 110.29
+  }
+ ],
+ "uses": "Carrying a container by its handles.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

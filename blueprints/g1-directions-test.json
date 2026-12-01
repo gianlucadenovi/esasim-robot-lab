@@ -1,0 +1,84 @@
+{
+    "esasim": {
+        "kind": "blueprint",
+        "flow_id": 149
+    },
+    "name": "G1 · Directions test",
+    "description": "Does a G1 policy go where it is told (forward, back, sideways, turning) and stand still with its feet down when told to stand? 16 robots on the CPU, on the chosen scenario's ground.",
+    "published_version": 8,
+    "updated": "2026-12-01 10:25:31",
+    "graph": {
+        "nodes": [
+            {
+                "id": "lib",
+                "type": "project-assets",
+                "x": -100,
+                "y": 160,
+                "params": {
+                    "files": "lib/*.py"
+                },
+                "title": "Robot Lab library"
+            },
+            {
+                "id": "g1",
+                "type": "project-assets",
+                "x": -100,
+                "y": 440,
+                "params": {
+                    "files": "g1/tasks/*.task.json, g1/robots/*/*, g1/actuators/*.actuator.json, g1/models/*, g1/policies/*/*.policy.pt, *_413536033.prop.json"
+                },
+                "title": "The G1 folder"
+            },
+            {
+                "id": "setup",
+                "type": "ws-robot-lab-setup",
+                "x": 340,
+                "y": 300,
+                "params": {
+                    "action": "Check",
+                    "scenarios": "g1-walk, g1-stairs-park, g1-obstacles-park, g1-course, g1-getup",
+                    "backend": "Auto",
+                    "sensors": "warn",
+                    "show": 3,
+                    "drive_policy": "g1-obstacles-park",
+                    "place": "g1-course"
+                },
+                "title": "Directions test",
+                "keep": {
+                    "folder": "g1",
+                    "ports": [
+                        "out"
+                    ]
+                }
+            }
+        ],
+        "edges": [
+            {
+                "id": "lib.files>setup.files",
+                "from": {
+                    "node": "lib",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "g1.files>setup.files",
+                "from": {
+                    "node": "g1",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            }
+        ],
+        "notes": [],
+        "dash": {
+            "items": []
+        }
+    }
+}

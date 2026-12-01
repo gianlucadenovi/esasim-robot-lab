@@ -1,0 +1,10 @@
+<mujoco model="box-cardboard-30">
+  <!-- Cardboard box · 30 cm · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="box-cardboard-30" pos="0 0 0">
+      <freejoint name="box-cardboard-30_free"/>
+      <geom name="box-cardboard-30_0" pos="0 0 0.15" type="box" size="0.15 0.15 0.15" mass="2" friction="0.5 0.005 0.0001" solref="0.03 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

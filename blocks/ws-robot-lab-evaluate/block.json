@@ -1,0 +1,155 @@
+{
+    "id": "ws-robot-lab-evaluate",
+    "version": "1",
+    "name": "Robot Lab · Evaluate",
+    "category": "Robotics",
+    "icon": "check",
+    "side": "backend",
+    "customizable": true,
+    "summary": "Scores a Robot Lab policy on its task's own test: held-out seeds, no exploration or sensor noise, no curriculum help; the first attempts play live in 3D, in real time; writes the scores and the policy",
+    "help": "Wire the same Project assets as Train to Files and a policy.pt to Policy. The scores: success rate, time to succeed, mean return, why attempts failed, and each reward term's mean. The same test on every machine, so scores compare across versions, projects and architectures. Live: the first attempt of the robots shown, in real time (channel robots), and a caption (channel status).",
+    "inputs": [
+        {
+            "id": "files",
+            "label": "Files",
+            "type": "files",
+            "many": true,
+            "formats": [
+                "py",
+                "xml",
+                "json",
+                "stl",
+                "obj",
+                "png"
+            ],
+            "help": "The Robot Lab library, the robot and the task files"
+        },
+        {
+            "id": "policy",
+            "label": "Policy",
+            "type": "files",
+            "formats": [
+                "pt"
+            ],
+            "help": "The Robot Lab policy (policy.pt) to score"
+        }
+    ],
+    "outputs": [
+        {
+            "id": "scores",
+            "label": "Scores",
+            "type": "metrics",
+            "formats": [
+                "json"
+            ],
+            "help": "scores.json"
+        },
+        {
+            "id": "card",
+            "label": "Policy card",
+            "type": "files",
+            "formats": [
+                "json",
+                "md"
+            ],
+            "help": "card.json and README.md with these scores"
+        },
+        {
+            "id": "view",
+            "label": "3D view files",
+            "type": "files",
+            "formats": [
+                "json"
+            ],
+            "help": "<robot>.robot.json and <task>.scene.json"
+        }
+    ],
+    "params": [
+        {
+            "key": "task",
+            "label": "Task",
+            "type": "text",
+            "default": "",
+            "help": "The task file (such as g1-standup); empty: the only one wired in"
+        },
+        {
+            "key": "episodes",
+            "label": "Attempts",
+            "type": "number",
+            "default": 200,
+            "min": 10,
+            "max": 100000
+        },
+        {
+            "key": "seed",
+            "label": "Seed",
+            "type": "number",
+            "default": 1000,
+            "help": "Keep it different from the training seed"
+        },
+        {
+            "key": "environments",
+            "label": "Robots at once",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "max": 32768,
+            "help": "0: the task's choice"
+        },
+        {
+            "key": "show",
+            "label": "Robots shown in 3D",
+            "type": "number",
+            "default": 4,
+            "min": 0,
+            "max": 16,
+            "help": "Their first attempt plays in real time in the 3D view; 0: none"
+        },
+        {
+            "key": "backend",
+            "label": "Backend",
+            "type": "select",
+            "default": "Auto",
+            "options": [
+                "Auto",
+                "NVIDIA",
+                "CPU"
+            ]
+        },
+        {
+            "key": "with_help",
+            "label": "With the training help",
+            "type": "bool",
+            "default": false,
+            "help": "Off: the true score, with no curriculum help"
+        }
+    ],
+    "hardware": [
+        "cpu",
+        "nvidia"
+    ],
+    "hardware_by": {
+        "param": "backend",
+        "map": {
+            "Auto": [
+                "cpu",
+                "nvidia"
+            ],
+            "CPU": [
+                "cpu"
+            ],
+            "NVIDIA": [
+                "nvidia"
+            ]
+        }
+    },
+    "packages": [
+        "torch",
+        "mujoco>=3.3,<4",
+        "mujoco-warp>=3.5,<4",
+        "warp-lang"
+    ],
+    "esasim": {
+        "version": 6
+    }
+}

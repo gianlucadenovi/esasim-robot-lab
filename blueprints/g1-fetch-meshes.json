@@ -1,0 +1,36 @@
+{
+    "esasim": {
+        "kind": "blueprint",
+        "flow_id": 143
+    },
+    "name": "G1 · Fetch meshes",
+    "description": "Brings the Unitree G1's meshes from MuJoCo Menagerie (BSD-3-Clause, Unitree Robotics) into g1/robots/unitree_g1/.",
+    "published_version": 1,
+    "updated": "2026-11-30 02:17:05",
+    "graph": {
+        "nodes": [
+            {
+                "id": "fetch",
+                "type": "ws-fetch-files-from-the-web",
+                "x": 0,
+                "y": 0,
+                "params": {
+                    "base": "https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_g1/assets",
+                    "files": "head_link.STL\nleft_ankle_pitch_link.STL\nleft_ankle_roll_link.STL\nleft_elbow_link.STL\nleft_hip_pitch_link.STL\nleft_hip_roll_link.STL\nleft_hip_yaw_link.STL\nleft_knee_link.STL\nleft_rubber_hand.STL\nleft_shoulder_pitch_link.STL\nleft_shoulder_roll_link.STL\nleft_shoulder_yaw_link.STL\nleft_wrist_pitch_link.STL\nleft_wrist_roll_link.STL\nleft_wrist_yaw_link.STL\nlogo_link.STL\npelvis.STL\npelvis_contour_link.STL\nright_ankle_pitch_link.STL\nright_ankle_roll_link.STL\nright_elbow_link.STL\nright_hip_pitch_link.STL\nright_hip_roll_link.STL\nright_hip_yaw_link.STL\nright_knee_link.STL\nright_rubber_hand.STL\nright_shoulder_pitch_link.STL\nright_shoulder_roll_link.STL\nright_shoulder_yaw_link.STL\nright_wrist_pitch_link.STL\nright_wrist_roll_link.STL\nright_wrist_yaw_link.STL\ntorso_link_rev_1_0.STL\nwaist_roll_link_rev_1_0.STL\nwaist_yaw_link_rev_1_0.STL\nhttps://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/79a68d43c43bf2a2b281495be4c0fe7759506db2/unitree_g1/LICENSE"
+                },
+                "title": "G1 meshes from MuJoCo Menagerie",
+                "keep": {
+                    "folder": "g1/robots/unitree_g1",
+                    "ports": [
+                        "files"
+                    ]
+                }
+            }
+        ],
+        "edges": [],
+        "notes": [],
+        "dash": {
+            "items": []
+        }
+    }
+}

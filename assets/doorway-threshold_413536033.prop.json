@@ -1,0 +1,168 @@
+{
+ "format": "esasim.prop/1",
+ "name": "doorway-threshold",
+ "title": "Door threshold \u00b7 3 cm",
+ "category": "Doors and passages",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.16,
+  2.9,
+  2.2
+ ],
+ "bounds": [
+  [
+   -0.08,
+   -1.45,
+   0.0
+  ],
+  [
+   0.08,
+   1.45,
+   2.2
+  ]
+ ],
+ "fixed": true,
+ "model": "doorway-threshold_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1242.264,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   1.1184
+  ],
+  "inertia_kgm2": [
+   1719.43328,
+   1200.57036,
+   521.85
+  ],
+  "inertia_frame_quat": [
+   0.70711,
+   0.70711,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "hardwood",
+   "painted concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.95,
+    1.1
+   ],
+   "half_size": [
+    0.06,
+    0.5,
+    1.1
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 607.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.95,
+    1.1
+   ],
+   "half_size": [
+    0.06,
+    0.5,
+    1.1
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 607.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    2.15
+   ],
+   "half_size": [
+    0.06,
+    0.45,
+    0.05
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 24.84,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.015
+   ],
+   "half_size": [
+    0.08,
+    0.45,
+    0.015
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.024,
+   "density": 700.0
+  }
+ ],
+ "uses": "A small lip in a narrow passage, easy to trip on.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

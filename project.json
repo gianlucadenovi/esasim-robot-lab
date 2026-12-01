@@ -7,9 +7,77 @@
     "name": "Robot Lab",
     "description": "Describe a robot task once (scene, robot, sensors, rewards, curriculum) and train, test and reuse its policy on any worker: NVIDIA, AMD, Intel, Apple, Tenstorrent or CPU. In development: milestone 1.",
     "type": "robotics",
-    "cover": "c2",
-    "cover_file": "assets/cover.svg",
+    "cover": "upload",
+    "cover_file": "assets/cover.jpg",
     "readme": "README.md",
-    "blueprints": [],
-    "blocks": []
+    "blueprints": [
+        {
+            "name": "G1 · 0 · Setup",
+            "file": "blueprints/g1-0-setup.json",
+            "published_version": 23,
+            "nodes": 4
+        },
+        {
+            "name": "G1 · 5 · Evaluate",
+            "file": "blueprints/g1-5-evaluate.json",
+            "published_version": 1,
+            "nodes": 6
+        },
+        {
+            "name": "G1 · Directions test",
+            "file": "blueprints/g1-directions-test.json",
+            "published_version": 8,
+            "nodes": 3
+        },
+        {
+            "name": "G1 · Fetch meshes",
+            "file": "blueprints/g1-fetch-meshes.json",
+            "published_version": 1,
+            "nodes": 1
+        },
+        {
+            "name": "G1 · Market cover",
+            "file": "blueprints/g1-market-cover.json",
+            "published_version": 3,
+            "nodes": 5
+        },
+        {
+            "name": "G1 · Train on the RTX 3070",
+            "file": "blueprints/g1-train-on-the-rtx-3070.json",
+            "published_version": 1,
+            "nodes": 4
+        }
+    ],
+    "blocks": [
+        {
+            "id": "ws-robot-lab-setup",
+            "version": 18,
+            "name": "Robot Lab · Setup"
+        },
+        {
+            "id": "ws-robot-lab-dashboard",
+            "version": 30,
+            "name": "Robot Lab · Dashboard"
+        },
+        {
+            "id": "ws-robot-lab-evaluate",
+            "version": 6,
+            "name": "Robot Lab · Evaluate"
+        },
+        {
+            "id": "ws-fetch-files-from-the-web",
+            "version": 1,
+            "name": "Fetch files from the web"
+        },
+        {
+            "id": "ws-mujoco-model-to-glb",
+            "version": 3,
+            "name": "MuJoCo model to GLB"
+        },
+        {
+            "id": "ws-robot-replay-to-frames",
+            "version": 2,
+            "name": "Robot replay to frames"
+        }
+    ]
 }

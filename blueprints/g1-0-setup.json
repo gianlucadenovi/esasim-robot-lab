@@ -1,0 +1,117 @@
+{
+    "esasim": {
+        "kind": "blueprint",
+        "flow_id": 144
+    },
+    "name": "G1 · 0 · Setup",
+    "description": "The Unitree G1 (Menagerie meshes, Playground physics): its dashboard, scenarios, training and tests, kept in the g1 folder.",
+    "published_version": 23,
+    "updated": "2026-12-01 14:47:09",
+    "graph": {
+        "nodes": [
+            {
+                "id": "lib",
+                "type": "project-assets",
+                "x": -100,
+                "y": 163,
+                "params": {
+                    "files": "lib/*.py"
+                },
+                "title": "Robot Lab library"
+            },
+            {
+                "id": "g1",
+                "type": "project-assets",
+                "x": -100,
+                "y": 440,
+                "params": {
+                    "files": "g1/tasks/*.task.json, g1/robots/*/*, g1/actuators/*.actuator.json, g1/models/*, g1/policies/*/*.policy.pt, *_413536033.prop.json"
+                },
+                "title": "The G1 folder: scenarios, robot and profile, models, policies, the marketplace o"
+            },
+            {
+                "id": "setup",
+                "type": "ws-robot-lab-setup",
+                "x": 340,
+                "y": 300,
+                "params": {
+                    "action": "Train",
+                    "scenarios": "g1-walk, g1-stairs-park, g1-obstacles-park, g1-course, g1-getup",
+                    "train": "g1-getup",
+                    "after": "",
+                    "start": "Start over",
+                    "minutes": 0,
+                    "backend": "NVIDIA",
+                    "sensors": "warn",
+                    "show": 3
+                },
+                "title": "Setup (the dashboard's buttons)",
+                "keep": {
+                    "folder": "g1",
+                    "ports": [
+                        "out"
+                    ]
+                }
+            },
+            {
+                "id": "dash",
+                "type": "ws-robot-lab-dashboard",
+                "x": 760,
+                "y": 140,
+                "params": {
+                    "folder": "g1",
+                    "order": "g1-walk, g1-stairs-park, g1-obstacles-park, g1-course, g1-getup",
+                    "to": "setup",
+                    "backend": "NVIDIA"
+                },
+                "title": "Robot Lab · G1"
+            }
+        ],
+        "edges": [
+            {
+                "id": "lib.files>setup.files",
+                "from": {
+                    "node": "lib",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "g1.files>setup.files",
+                "from": {
+                    "node": "g1",
+                    "port": "files"
+                },
+                "to": {
+                    "node": "setup",
+                    "port": "files"
+                }
+            },
+            {
+                "id": "setup.telemetry>dash.data",
+                "from": {
+                    "node": "setup",
+                    "port": "telemetry"
+                },
+                "to": {
+                    "node": "dash",
+                    "port": "data"
+                }
+            }
+        ],
+        "notes": [],
+        "dash": {
+            "items": {
+                "dash": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 12,
+                    "h": 23
+                }
+            }
+        }
+    }
+}

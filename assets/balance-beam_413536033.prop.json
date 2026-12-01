@@ -1,0 +1,168 @@
+{
+ "format": "esasim.prop/1",
+ "name": "balance-beam",
+ "title": "Balance beam \u00b7 3 m",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  3.0,
+  0.5,
+  0.3
+ ],
+ "bounds": [
+  [
+   -1.5,
+   -0.25,
+   0.0
+  ],
+  [
+   1.5,
+   0.25,
+   0.3
+  ]
+ ],
+ "fixed": true,
+ "model": "balance-beam_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 60.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.129
+  ],
+  "inertia_kgm2": [
+   67.48084,
+   66.64155,
+   1.53496
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "pine",
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.27
+   ],
+   "half_size": [
+    1.5,
+    0.1,
+    0.03
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.5928,
+   "density": 99.8
+  },
+  {
+   "type": "box",
+   "pos": [
+    -1.3,
+    0.0,
+    0.12
+   ],
+   "half_size": [
+    0.05,
+    0.25,
+    0.12
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 18.8024,
+   "density": 1566.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.12
+   ],
+   "half_size": [
+    0.05,
+    0.25,
+    0.12
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 18.8024,
+   "density": 1566.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.3,
+    0.0,
+    0.12
+   ],
+   "half_size": [
+    0.05,
+    0.25,
+    0.12
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 18.8024,
+   "density": 1566.87
+  }
+ ],
+ "uses": "Narrow footing: one foot in front of the other.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

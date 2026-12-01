@@ -1,0 +1,92 @@
+{
+ "format": "esasim.prop/1",
+ "name": "box-cardboard-50",
+ "title": "Cardboard box \u00b7 50 \u00d7 40 \u00d7 35 cm",
+ "category": "Boxes",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.5,
+  0.4,
+  0.352
+ ],
+ "bounds": [
+  [
+   -0.25,
+   -0.2,
+   0.0
+  ],
+  [
+   0.25,
+   0.2,
+   0.352
+  ]
+ ],
+ "fixed": false,
+ "model": "box-cardboard-50_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 6.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.175
+  ],
+  "inertia_kgm2": [
+   0.14125,
+   0.18625,
+   0.205
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "cardboard"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.175
+   ],
+   "half_size": [
+    0.25,
+    0.2,
+    0.175
+   ],
+   "material": "cardboard",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.03,
+    1.0
+   ],
+   "mass_kg": 6.0,
+   "density": 85.71
+  }
+ ],
+ "uses": "Lifting and carrying a bulky box.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

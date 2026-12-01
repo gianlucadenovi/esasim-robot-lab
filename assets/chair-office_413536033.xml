@@ -1,0 +1,22 @@
+<mujoco model="chair-office">
+  <!-- Office chair · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="chair-office" pos="0 0 0">
+      <freejoint name="chair-office_free"/>
+      <geom name="chair-office_0" pos="0.1304 0 0.05" type="box" size="0.16 0.025 0.02" mass="0.4253" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_1" pos="0.2804 0 0.025" type="cylinder" size="0.025 0.025" mass="0.0652" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_2" pos="0.0198 0.1522 0.05" type="box" size="0.16 0.025 0.02" euler="0 0 1.25664" mass="0.4253" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_3" pos="0.0662 0.2948 0.025" type="cylinder" size="0.025 0.025" mass="0.0652" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_4" pos="-0.159 0.094 0.05" type="box" size="0.16 0.025 0.02" euler="0 0 2.51327" mass="0.4253" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_5" pos="-0.2804 0.1822 0.025" type="cylinder" size="0.025 0.025" mass="0.0652" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_6" pos="-0.159 -0.094 0.05" type="box" size="0.16 0.025 0.02" euler="0 0 3.76991" mass="0.4253" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_7" pos="-0.2804 -0.1822 0.025" type="cylinder" size="0.025 0.025" mass="0.0652" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_8" pos="0.0198 -0.1522 0.05" type="box" size="0.16 0.025 0.02" euler="0 0 5.02655" mass="0.4253" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_9" pos="0.0662 -0.2948 0.025" type="cylinder" size="0.025 0.025" mass="0.0652" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_10" pos="-0.0296 0 0.26" type="cylinder" size="0.025 0.2" mass="4.313" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_11" pos="-0.0296 0 0.48" type="box" size="0.24 0.24 0.035" mass="2.8206" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="chair-office_12" pos="-0.2596 0 0.78" type="box" size="0.03 0.23 0.25" mass="2.4135" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,267 @@
+{
+ "format": "esasim.prop/1",
+ "name": "chair-wood",
+ "title": "Wooden chair",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.44,
+  0.44,
+  0.94
+ ],
+ "bounds": [
+  [
+   -0.22,
+   -0.22,
+   0.0
+  ],
+  [
+   0.22,
+   0.22,
+   0.94
+  ]
+ ],
+ "fixed": false,
+ "model": "chair-wood_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 5.0,
+  "center_of_mass": [
+   -0.0527,
+   0.0,
+   0.5022
+  ],
+  "inertia_kgm2": [
+   0.36364,
+   0.3327,
+   0.18966
+  ],
+  "inertia_frame_quat": [
+   0.9697,
+   0.0,
+   -0.24429,
+   0.0
+  ],
+  "materials": [
+   "hardwood"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.19,
+    -0.19,
+    0.225
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.225
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2495,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.19,
+    0.19,
+    0.225
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.225
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2495,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.19,
+    -0.19,
+    0.225
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.225
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2495,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.19,
+    0.19,
+    0.225
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.225
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2495,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.47
+   ],
+   "half_size": [
+    0.22,
+    0.22,
+    0.02
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.6837,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2,
+    -0.19,
+    0.7
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.24
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2661,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2,
+    0.19,
+    0.7
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.24
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2661,
+   "density": 346.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2,
+    0.0,
+    0.83
+   ],
+   "half_size": [
+    0.015,
+    0.21,
+    0.09
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.786,
+   "density": 346.55
+  }
+ ],
+ "uses": "Sitting down, pushing it in, walking around it.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

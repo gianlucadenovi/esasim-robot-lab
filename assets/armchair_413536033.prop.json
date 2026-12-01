@@ -1,0 +1,167 @@
+{
+ "format": "esasim.prop/1",
+ "name": "armchair",
+ "title": "Armchair",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.86,
+  0.84,
+  0.85
+ ],
+ "bounds": [
+  [
+   -0.43,
+   -0.42,
+   0.0
+  ],
+  [
+   0.43,
+   0.42,
+   0.85
+  ]
+ ],
+ "fixed": false,
+ "model": "armchair_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 25.0,
+  "center_of_mass": [
+   -0.0312,
+   0.0,
+   0.3169
+  ],
+  "inertia_kgm2": [
+   3.48211,
+   2.6481,
+   2.40607
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.8651,
+   0.0,
+   0.50159
+  ],
+  "materials": [
+   "upholstery"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.03,
+    0.0,
+    0.22
+   ],
+   "half_size": [
+    0.4,
+    0.3,
+    0.22
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 13.1894,
+   "density": 62.45
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.34,
+    0.0,
+    0.62
+   ],
+   "half_size": [
+    0.09,
+    0.4,
+    0.23
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 4.1367,
+   "density": 62.45
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.03,
+    -0.36,
+    0.32
+   ],
+   "half_size": [
+    0.4,
+    0.06,
+    0.32
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 3.8369,
+   "density": 62.45
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.03,
+    0.36,
+    0.32
+   ],
+   "half_size": [
+    0.4,
+    0.06,
+    0.32
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 3.8369,
+   "density": 62.45
+  }
+ ],
+ "uses": "Sitting down with arms to push on.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

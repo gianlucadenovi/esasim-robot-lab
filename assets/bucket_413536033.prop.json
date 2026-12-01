@@ -1,0 +1,111 @@
+{
+ "format": "esasim.prop/1",
+ "name": "bucket",
+ "title": "Bucket",
+ "category": "Boxes",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.27,
+  0.27,
+  0.28
+ ],
+ "bounds": [
+  [
+   -0.135,
+   -0.135,
+   0.0
+  ],
+  [
+   0.135,
+   0.135,
+   0.28
+  ]
+ ],
+ "fixed": false,
+ "model": "bucket_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 0.5,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1402
+  ],
+  "inertia_kgm2": [
+   0.00513,
+   0.00513,
+   0.00375
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "polypropylene"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.005
+   ],
+   "radius": 0.12,
+   "half_height": 0.005,
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0172,
+   "density": 37.93
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.145
+   ],
+   "radius": 0.1225,
+   "half_height": 0.135,
+   "material": "polypropylene",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4828,
+   "density": 37.93
+  }
+ ],
+ "uses": "Small things to pick up by the rim or the handle.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

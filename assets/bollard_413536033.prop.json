@@ -1,0 +1,89 @@
+{
+ "format": "esasim.prop/1",
+ "name": "bollard",
+ "title": "Bollard",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.154,
+  0.154,
+  1.0
+ ],
+ "bounds": [
+  [
+   -0.077,
+   -0.077,
+   0.0
+  ],
+  [
+   0.077,
+   0.077,
+   1.0
+  ]
+ ],
+ "fixed": true,
+ "model": "bollard_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 40.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.5
+  ],
+  "inertia_kgm2": [
+   3.38958,
+   3.38958,
+   0.1125
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "radius": 0.075,
+   "half_height": 0.5,
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 40.0,
+   "density": 2263.54
+  }
+ ],
+ "uses": "A post to avoid: tall and thin.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

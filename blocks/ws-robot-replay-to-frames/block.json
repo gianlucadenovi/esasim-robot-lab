@@ -1,0 +1,82 @@
+{
+    "id": "ws-robot-replay-to-frames",
+    "version": "1",
+    "name": "Robot replay to frames",
+    "category": "Simulation",
+    "icon": "play",
+    "side": "backend",
+    "customizable": true,
+    "summary": "A robot's recorded motion (MuJoCo qpos, esasim.robot-replay/1) as frames the 3D views play: a sample animation to ship with a robot.",
+    "help": "Wire the robot's MJCF (and meshes), its view model (esasim.robot/1, .robot.json, as Robot Lab makes it) and a replay (esasim.robot-replay/1: qpos per frame at fps, as Robot Lab saves with a policy). It writes <name>.frames.json (the robot's position, orientation and joint angles at each frame, as the 3D scene view plays them back on its timeline) and a copy of the replay as <name>.replay.json, for MuJoCo users.",
+    "inputs": [
+        {
+            "id": "model",
+            "label": "Robot",
+            "type": "files",
+            "many": true,
+            "formats": [
+                "xml",
+                "stl",
+                "obj",
+                "json"
+            ],
+            "help": "The MJCF, its meshes and its .robot.json view model"
+        },
+        {
+            "id": "replay",
+            "label": "Replay",
+            "type": "files",
+            "many": true,
+            "formats": [
+                "json"
+            ],
+            "help": "esasim.robot-replay/1"
+        }
+    ],
+    "outputs": [
+        {
+            "id": "frames",
+            "label": "Animation",
+            "type": "files",
+            "formats": [
+                "json"
+            ],
+            "help": "<name>.frames.json and <name>.replay.json"
+        }
+    ],
+    "params": [
+        {
+            "key": "name",
+            "label": "Name",
+            "type": "text",
+            "default": "robot.walk",
+            "help": "Files: <name>.frames.json, <name>.replay.json"
+        },
+        {
+            "key": "fps",
+            "label": "Frames a second",
+            "type": "number",
+            "default": 25,
+            "min": 5,
+            "max": 120
+        },
+        {
+            "key": "seconds",
+            "label": "At most (seconds)",
+            "type": "number",
+            "default": 20,
+            "min": 1,
+            "max": 600
+        }
+    ],
+    "hardware": [
+        "cpu"
+    ],
+    "packages": [
+        "mujoco>=3.3,<4",
+        "numpy"
+    ],
+    "esasim": {
+        "version": 2
+    }
+}

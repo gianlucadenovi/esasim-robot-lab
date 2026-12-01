@@ -1,0 +1,98 @@
+{
+    "id": "ws-mujoco-model-to-glb",
+    "version": "1",
+    "name": "MuJoCo model to GLB",
+    "category": "Simulation",
+    "icon": "robot-arm",
+    "side": "backend",
+    "customizable": true,
+    "summary": "A robot (MJCF and its meshes) posed at a keyframe, as one GLB with its materials: for pictures, previews and catalogs.",
+    "help": "Wire the robot's files (its .xml and the meshes it names) to Model. The block poses the robot at a keyframe of the model (Keyframe, empty: the first), and writes every visual geom where MuJoCo puts it, each with its material's colour, metalness, roughness and glow, as one GLB (y up, metres). Large CAD meshes are simplified to at most Triangles per mesh, keeping sharp edges sharp. Compact (on by default) stores positions and normals as integers (glTF KHR_mesh_quantization): about half the size, with no difference to see. Wire the GLB to the Ray tracer for a photoreal picture, to a 3D view, or keep it in the project's assets.",
+    "inputs": [
+        {
+            "id": "model",
+            "label": "Model",
+            "type": "files",
+            "many": true,
+            "formats": [
+                "xml",
+                "stl",
+                "obj",
+                "msh",
+                "png"
+            ],
+            "help": "The MJCF file and the meshes and textures it names"
+        }
+    ],
+    "outputs": [
+        {
+            "id": "glb",
+            "label": "GLB",
+            "type": "files",
+            "formats": [
+                "glb"
+            ],
+            "help": "The posed robot, one GLB"
+        }
+    ],
+    "params": [
+        {
+            "key": "model",
+            "label": "Model file",
+            "type": "text",
+            "default": "",
+            "help": "The .xml to read when several are wired (empty: the first)"
+        },
+        {
+            "key": "keyframe",
+            "label": "Keyframe",
+            "type": "text",
+            "default": "",
+            "help": "The pose (a keyframe of the model; empty: the first)"
+        },
+        {
+            "key": "name",
+            "label": "File name",
+            "type": "text",
+            "default": "",
+            "help": "Empty: <model>.preview.glb"
+        },
+        {
+            "key": "max_faces",
+            "label": "Triangles per mesh",
+            "type": "number",
+            "default": 20000,
+            "min": 500,
+            "max": 500000
+        },
+        {
+            "key": "crease_deg",
+            "label": "Sharp edges from (degrees)",
+            "type": "number",
+            "default": 40,
+            "min": 1,
+            "max": 180
+        },
+        {
+            "key": "compact",
+            "label": "Compact",
+            "type": "bool",
+            "default": true,
+            "help": "Positions and normals stored as integers (glTF KHR_mesh_quantization, read by three.js, Blender and the Ray tracer): about half the size, no difference to see"
+        }
+    ],
+    "hardware": [
+        "cpu"
+    ],
+    "packages": [
+        "mujoco>=3.3,<4",
+        "trimesh",
+        "numpy",
+        "fast_simplification",
+        "networkx",
+        "scipy"
+    ],
+    "esasim": {
+        "version": 3
+    }
+}

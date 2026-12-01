@@ -1,0 +1,13 @@
+<mujoco model="cinder-blocks-row">
+  <!-- Cinder blocks · a row of 5 · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="cinder-blocks-row" pos="0 0 0">
+      <geom name="cinder-blocks-row_0" pos="-0.0025 -0.897 0.1" type="box" size="0.1 0.2 0.1" euler="0 0 -0.16" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="cinder-blocks-row_1" pos="0.0175 -0.447 0.1" type="box" size="0.1 0.2 0.1" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="cinder-blocks-row_2" pos="-0.0025 0.003 0.1" type="box" size="0.1 0.2 0.1" euler="0 0 0.16" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="cinder-blocks-row_3" pos="0.0175 0.453 0.1" type="box" size="0.1 0.2 0.1" euler="0 0 -0.08" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="cinder-blocks-row_4" pos="-0.0025 0.903 0.1" type="box" size="0.1 0.2 0.1" euler="0 0 0.08" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

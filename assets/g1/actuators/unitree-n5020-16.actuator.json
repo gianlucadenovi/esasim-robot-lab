@@ -1,0 +1,33 @@
+{
+ "format": "esasim.actuator/1",
+ "id": "unitree-n5020-16",
+ "name": "Unitree N5020-16 (G1 shoulders, elbows, wrist roll)",
+ "maker": "Unitree",
+ "type": "electric, geared (low-inertia inner-rotor PMSM, planetary)",
+ "torque": {
+  "peak_nm": 25
+ },
+ "speed": {
+  "full_torque_rad_s": 30.86,
+  "no_load_rad_s": 40.13
+ },
+ "rotor_inertia_kgm2": 0.003609725,
+ "friction_nm": 0.6,
+ "damping_nms": 0.06,
+ "delay_ms": 2,
+ "variation": {
+  "strength_pct": 10,
+  "kp_pct": 10,
+  "kd_pct": 10,
+  "delay_ms": [
+   0,
+   6
+  ]
+ },
+ "used_in": "shoulder pitch/roll/yaw, elbow, wrist roll (both arms)",
+ "source": {
+  "kind": "published",
+  "note": "Peak torque: the joint's effort limit in Unitree's G1 29-DOF rev 1.0 robot description (also in MuJoCo Menagerie's G1). Torque-speed corners (full torque up to 30.86 rad/s, none left at 40.13 rad/s), reflected rotor inertia (armature) and friction (static 0.6 N·m, viscous 0.06 N·m·s/rad): Unitree's own actuator models in unitree_rl_lab (unitree_actuators.py). Continuous torque is not published.",
+  "url": "https://github.com/unitreerobotics/unitree_rl_lab"
+ }
+}

@@ -1,0 +1,67 @@
+{
+    "id": "ws-robot-lab-dashboard",
+    "version": "1",
+    "name": "Robot Lab · Dashboard",
+    "category": "Robotics",
+    "icon": "dashboard",
+    "side": "frontend",
+    "customizable": true,
+    "summary": "A robot project in three tabs and a training dialog: the robot (profile, joints and motors, sensors wired to what the policy reads, 3D view of where they sit, JSON editor), the scenarios each on its o",
+    "help": "Put it in a flow with a Robot Lab · Setup block (node id in Block it drives, default setup) whose output is kept in the project folder named in Folder (such as h1), and wire Setup's live telemetry into it. It reads the robot profile (Folder/robots/<robot>/<robot>.profile.json), the robot's 3D model (Folder/view/<robot>.robot.json), the scenarios (Folder/tasks/*.task.json), the policies' cards and the last check (Folder/status/). Robot: what the robot is, its body, joint groups and motors; its sensors wired to what the policy and the critic read, with a warning when the policy reads simulator truth; a 3D view of where each sensor sits and what it sees; the profile as JSON. Scenarios: each one's goal, commands, world (ground, materials, objects, lights, sounds), rewards, pushes and starts, training and JSON. Settings: choices for the whole project. Training (header button): pick the scenarios and their order, start, and watch the one learning. Save writes the scenarios and the profile changed; Check checks them all. Order: the scenarios' order, names separated by commas.",
+    "inputs": [
+        {
+            "id": "data",
+            "label": "Live",
+            "type": "stream",
+            "many": true,
+            "optional": true,
+            "help": "The Setup block's live telemetry: training rows and captions"
+        }
+    ],
+    "outputs": [],
+    "params": [
+        {
+            "key": "folder",
+            "label": "Folder",
+            "type": "text",
+            "default": "h1",
+            "help": "The project folder the Setup block keeps its output in"
+        },
+        {
+            "key": "order",
+            "label": "Order",
+            "type": "text",
+            "default": "",
+            "help": "The scenarios in training order, separated by commas"
+        },
+        {
+            "key": "to",
+            "label": "Block it drives",
+            "type": "text",
+            "default": "setup",
+            "help": "The node id of the Setup block"
+        },
+        {
+            "key": "backend",
+            "label": "Train on",
+            "type": "select",
+            "default": "NVIDIA",
+            "options": [
+                "NVIDIA",
+                "Auto",
+                "CPU"
+            ]
+        }
+    ],
+    "view": {
+        "w": 6,
+        "h": 7,
+        "resize": "both"
+    },
+    "permissions": [
+        "run"
+    ],
+    "esasim": {
+        "version": 30
+    }
+}

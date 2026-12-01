@@ -1,0 +1,168 @@
+{
+ "format": "esasim.prop/1",
+ "name": "door-frame-open",
+ "title": "Door frame with open door",
+ "category": "Doors and passages",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.905,
+  2.9,
+  2.2
+ ],
+ "bounds": [
+  [
+   -0.452,
+   -1.45,
+   0.0
+  ],
+  [
+   0.453,
+   1.45,
+   2.2
+  ]
+ ],
+ "fixed": true,
+ "model": "door-frame-open_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1285.208,
+  "center_of_mass": [
+   -0.3775,
+   0.0157,
+   1.1185
+  ],
+  "inertia_kgm2": [
+   1740.98195,
+   1219.53298,
+   545.47705
+  ],
+  "inertia_frame_quat": [
+   0.70784,
+   0.70637,
+   -0.00331,
+   -0.00153
+  ],
+  "materials": [
+   "hardwood",
+   "painted concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.3925,
+    -0.95,
+    1.1
+   ],
+   "half_size": [
+    0.06,
+    0.5,
+    1.1
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 607.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.3925,
+    0.95,
+    1.1
+   ],
+   "half_size": [
+    0.06,
+    0.5,
+    1.1
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 607.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.3925,
+    0.0,
+    2.15
+   ],
+   "half_size": [
+    0.06,
+    0.45,
+    0.05
+   ],
+   "material": "painted concrete",
+   "friction": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 24.84,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0275,
+    0.44,
+    1.05
+   ],
+   "half_size": [
+    0.425,
+    0.02,
+    1.04
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 45.968,
+   "density": 650.0
+  }
+ ],
+ "uses": "Walking through a doorway: a narrow passage with a door at the side.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}
