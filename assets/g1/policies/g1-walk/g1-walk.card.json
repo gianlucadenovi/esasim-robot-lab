@@ -1,0 +1,395 @@
+{
+  "format": "esasim.policy-card/1",
+  "task": {
+    "name": "g1-walk",
+    "description": "Scenario 1 \u00b7 Walk and stand: on flat ground the G1 goes where it is told (forward up to 1 m/s, back up to 0.5 m/s, sideways, turning) and, a quarter of the time, is told to stand: then it finishes its stride, stops and stands still with both feet down instead of stepping on the spot (its gait clock fades out over 0.8 s after a stop). Commands change every 2 to 5 s, as when it is driven, so it practises many starts and stops. Steps pay only while it is asked to move, one foot after the other, always one on the ground; leaning, a bent waist, jerky actions, fast joints and bouncing cost.",
+    "digest": "2167eca1b703"
+  },
+  "robot": {
+    "file": "unitree_g1.xml",
+    "base": "pelvis",
+    "floating_base": true,
+    "mass_kg": 33.34
+  },
+  "control": {
+    "rate_hz": 50.0,
+    "action_type": "joint_position",
+    "action_scale": 0.5,
+    "action_clip": 5.0,
+    "joints": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "default_pose": [
+      -0.312,
+      0.0,
+      0.0,
+      0.669,
+      -0.363,
+      0.0,
+      -0.312,
+      0.0,
+      0.0,
+      0.669,
+      -0.363,
+      0.0,
+      0.0,
+      0.0,
+      0.073,
+      0.2,
+      0.2,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      -0.2,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target": "default_pose + action \u00d7 action_scale: joint position targets, which each motor follows by its PD gains (actuators: kp, kv), within its torque-speed limit"
+  },
+  "inputs": {
+    "size": 290,
+    "layout": [
+      {
+        "term": "base_lin_vel",
+        "size": 3,
+        "noise": 0.1
+      },
+      {
+        "term": "base_ang_vel",
+        "size": 3,
+        "scale": 0.25,
+        "noise": 0.2
+      },
+      {
+        "term": "projected_gravity",
+        "size": 3,
+        "noise": 0.05
+      },
+      {
+        "term": "velocity_command",
+        "size": 3
+      },
+      {
+        "term": "joint_pos",
+        "size": 29,
+        "noise": 0.01,
+        "per": "joint"
+      },
+      {
+        "term": "joint_vel",
+        "size": 29,
+        "scale": 0.05,
+        "noise": 1.5,
+        "per": "joint"
+      },
+      {
+        "term": "last_action",
+        "size": 29,
+        "per": "joint"
+      },
+      {
+        "term": "gait_clock",
+        "size": 4
+      },
+      {
+        "term": "height_map",
+        "size": 187,
+        "noise": 0.03,
+        "params": {
+          "size": [
+            1.6,
+            1.0
+          ],
+          "spacing": 0.1
+        }
+      }
+    ],
+    "normalization": "built into the ONNX network"
+  },
+  "outputs": {
+    "size": 29,
+    "meaning": "one action per joint, in the order of control.joints"
+  },
+  "actuators": [
+    {
+      "group": "hips_pitch",
+      "motor": "unitree-n7520-14.3",
+      "name": "Unitree N7520-14.3 (G1 hip pitch and yaw, waist yaw)",
+      "digest": "238f75a4cf",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 88,
+      "source": "published"
+    },
+    {
+      "group": "hips_yaw",
+      "motor": "unitree-n7520-14.3",
+      "name": "Unitree N7520-14.3 (G1 hip pitch and yaw, waist yaw)",
+      "digest": "238f75a4cf",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 88,
+      "source": "published"
+    },
+    {
+      "group": "hips_roll",
+      "motor": "unitree-n7520-22.5",
+      "name": "Unitree N7520-22.5 (G1 hip roll and knee)",
+      "digest": "a0d5933623",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 139,
+      "source": "published"
+    },
+    {
+      "group": "knees",
+      "motor": "unitree-n7520-22.5",
+      "name": "Unitree N7520-22.5 (G1 hip roll and knee)",
+      "digest": "a0d5933623",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 139,
+      "source": "published"
+    },
+    {
+      "group": "ankles_pitch",
+      "motor": "unitree-n5020-16-x2",
+      "name": "Two Unitree N5020-16 in a parallel linkage (G1 ankles, waist roll and pitch)",
+      "digest": "ed78eb788a",
+      "kp": 20,
+      "kv": 1,
+      "peak_nm": 50,
+      "source": "published"
+    },
+    {
+      "group": "ankles_roll",
+      "motor": "unitree-n5020-16-x2",
+      "name": "Two Unitree N5020-16 in a parallel linkage (G1 ankles, waist roll and pitch)",
+      "digest": "ed78eb788a",
+      "kp": 2,
+      "kv": 0.2,
+      "peak_nm": 50,
+      "source": "published"
+    },
+    {
+      "group": "waist_yaw",
+      "motor": "unitree-n7520-14.3",
+      "name": "Unitree N7520-14.3 (G1 hip pitch and yaw, waist yaw)",
+      "digest": "238f75a4cf",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 88,
+      "source": "published"
+    },
+    {
+      "group": "waist_roll_pitch",
+      "motor": "unitree-n5020-16-x2",
+      "name": "Two Unitree N5020-16 in a parallel linkage (G1 ankles, waist roll and pitch)",
+      "digest": "ed78eb788a",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 50,
+      "source": "published"
+    },
+    {
+      "group": "arms",
+      "motor": "unitree-n5020-16",
+      "name": "Unitree N5020-16 (G1 shoulders, elbows, wrist roll)",
+      "digest": "8eb1fce1a6",
+      "kp": 75,
+      "kv": 2,
+      "peak_nm": 25,
+      "source": "published"
+    },
+    {
+      "group": "wrists_roll",
+      "motor": "unitree-n5020-16",
+      "name": "Unitree N5020-16 (G1 shoulders, elbows, wrist roll)",
+      "digest": "8eb1fce1a6",
+      "kp": 2,
+      "kv": 0.2,
+      "peak_nm": 25,
+      "source": "published"
+    },
+    {
+      "group": "wrists_pitch_yaw",
+      "motor": "unitree-w4010-25",
+      "name": "Unitree W4010-25 (G1 wrist pitch and yaw)",
+      "digest": "07e0ecca4a",
+      "kp": 2,
+      "kv": 0.2,
+      "peak_nm": 5,
+      "source": "published"
+    }
+  ],
+  "scores": {
+    "score": 95.4,
+    "success_pct": 100.0,
+    "help_pct": 0.0,
+    "measured_on": "training attempts (see Evaluate for held-out conditions)",
+    "motors": {
+      "groups": {
+        "hips_pitch": {
+          "motor": "unitree-n7520-14.3",
+          "peak_torque_nm": 53.5,
+          "peak_torque_pct": 60.7,
+          "peak_speed_rad_s": 5.74,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 11.5
+        },
+        "hips_roll": {
+          "motor": "unitree-n7520-22.5",
+          "peak_torque_nm": 84.1,
+          "peak_torque_pct": 60.5,
+          "peak_speed_rad_s": 3.6,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 3.3
+        },
+        "hips_yaw": {
+          "motor": "unitree-n7520-14.3",
+          "peak_torque_nm": 48.2,
+          "peak_torque_pct": 54.8,
+          "peak_speed_rad_s": 5.04,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 2.8
+        },
+        "knees": {
+          "motor": "unitree-n7520-22.5",
+          "peak_torque_nm": 59.3,
+          "peak_torque_pct": 42.6,
+          "peak_speed_rad_s": 11.97,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 14.1
+        },
+        "ankles_pitch": {
+          "motor": "unitree-n5020-16-x2",
+          "peak_torque_nm": 54.4,
+          "peak_torque_pct": 108.8,
+          "peak_speed_rad_s": 16.16,
+          "at_limit_pct": 0.57,
+          "above_continuous_pct": 0.0,
+          "power_w": 12.2
+        },
+        "ankles_roll": {
+          "motor": "unitree-n5020-16-x2",
+          "peak_torque_nm": 4.4,
+          "peak_torque_pct": 8.8,
+          "peak_speed_rad_s": 14.99,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 0.3
+        },
+        "waist_yaw": {
+          "motor": "unitree-n7520-14.3",
+          "peak_torque_nm": 15.9,
+          "peak_torque_pct": 18.1,
+          "peak_speed_rad_s": 1.34,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 0.0
+        },
+        "waist_roll_pitch": {
+          "motor": "unitree-n5020-16-x2",
+          "peak_torque_nm": 33.2,
+          "peak_torque_pct": 66.4,
+          "peak_speed_rad_s": 2.74,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 0.6
+        },
+        "arms": {
+          "motor": "unitree-n5020-16",
+          "peak_torque_nm": 15.3,
+          "peak_torque_pct": 61.1,
+          "peak_speed_rad_s": 2.92,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 2.1
+        },
+        "wrists_roll": {
+          "motor": "unitree-n5020-16",
+          "peak_torque_nm": 1.0,
+          "peak_torque_pct": 3.9,
+          "peak_speed_rad_s": 2.73,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 0.1
+        },
+        "wrists_pitch_yaw": {
+          "motor": "unitree-w4010-25",
+          "peak_torque_nm": 1.8,
+          "peak_torque_pct": 36.4,
+          "peak_speed_rad_s": 3.47,
+          "at_limit_pct": 0.0,
+          "above_continuous_pct": 0.0,
+          "power_w": 0.1
+        }
+      },
+      "power_w": 47.1,
+      "energy_j_per_m": 134.4,
+      "measured_on": "the last seconds of training"
+    },
+    "gait": {
+      "lift_cm": 8.1,
+      "step_s": 0.368,
+      "steps": 3901,
+      "steps_per_s": 2.74,
+      "alternate_pct": 100.0,
+      "slip_cm_s": 5.6,
+      "walks": true,
+      "problems": [],
+      "measured_on": "the last seconds of training"
+    }
+  },
+  "training": {
+    "task_digest": "2167eca1b703",
+    "device": "NVIDIA GeForce RTX 3070 (MuJoCo Warp)",
+    "robots": 4096,
+    "steps_m": 845.4,
+    "minutes": 40.0,
+    "iterations": 1122,
+    "algorithm": "PPO",
+    "seed": 1,
+    "stopped": "time"
+  },
+  "made": "2026-12-01 11:14 UTC",
+  "generator": "EsaSim Robot Lab"
+}
