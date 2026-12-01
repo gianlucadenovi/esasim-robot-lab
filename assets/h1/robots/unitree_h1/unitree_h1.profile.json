@@ -1,0 +1,267 @@
+{
+ "format": "esasim.robot-profile/1",
+ "name": "Unitree H1",
+ "model": "unitree_h1.xml",
+ "view": "unitree_h1.robot.json",
+ "source": {
+  "from": "NVIDIA Isaac Sim assets 6.1 · Robots/Unitree/H1/h1.usda",
+  "license": "BSD-3-Clause (Unitree Robotics)"
+ },
+ "base": "pelvis",
+ "body": {
+  "feet": [
+   "left_ankle_link",
+   "right_ankle_link"
+  ],
+  "torso": "torso_link",
+  "standing_height": "auto",
+  "fall_height": 0.45,
+  "step_height": 0.08,
+  "legs": 2
+ },
+ "joint_groups": {
+  "hips_yaw_roll": ".*_hip_(yaw|roll)(_joint)?",
+  "hips_pitch": ".*_hip_pitch(_joint)?",
+  "knees": ".*_knee(_joint)?",
+  "ankles": ".*_ankle(_joint)?",
+  "torso": "torso(_joint)?",
+  "arms": ".*_(shoulder_[a-z]+|elbow)(_joint)?"
+ },
+ "default_pose": {
+  "hips_yaw_roll": 0.0,
+  "hips_pitch": -0.28,
+  "knees": 0.79,
+  "ankles": -0.52,
+  "torso": 0.0,
+  ".*_shoulder_pitch(_joint)?": 0.28,
+  ".*_shoulder_(roll|yaw)(_joint)?": 0.0,
+  ".*_elbow(_joint)?": 0.52
+ },
+ "actuators": [
+  {
+   "group": "hips_yaw_roll",
+   "motor": "unitree-h1-hip",
+   "kp": 150,
+   "kv": 5
+  },
+  {
+   "group": "hips_pitch",
+   "motor": "unitree-h1-hip",
+   "kp": 200,
+   "kv": 5
+  },
+  {
+   "group": "knees",
+   "motor": "unitree-h1-knee",
+   "kp": 200,
+   "kv": 5
+  },
+  {
+   "group": "torso",
+   "motor": "unitree-h1-hip",
+   "kp": 200,
+   "kv": 5
+  },
+  {
+   "group": "ankles",
+   "motor": "unitree-h1-ankle",
+   "kp": 20,
+   "kv": 4
+  },
+  {
+   "group": "arms",
+   "motor": "unitree-h1-arm",
+   "kp": 40,
+   "kv": 10
+  }
+ ],
+ "control": {
+  "rate_hz": 50,
+  "action": "joint_position",
+  "action_scale": 0.5
+ },
+ "sensors": [
+  {
+   "id": "imu",
+   "type": "imu",
+   "name": "IMU",
+   "mount": {
+    "link": "imu_link"
+   },
+   "rate_hz": 200,
+   "latency_ms": 2,
+   "noise": {
+    "gyro": 0.2,
+    "gravity": 0.05
+   },
+   "outputs": [
+    "base_ang_vel",
+    "projected_gravity"
+   ]
+  },
+  {
+   "id": "encoders",
+   "type": "joint_encoders",
+   "name": "Joint encoders",
+   "joints": "all",
+   "rate_hz": 500,
+   "latency_ms": 1,
+   "noise": {
+    "position": 0.01,
+    "velocity": 1.5
+   },
+   "outputs": [
+    "joint_pos",
+    "joint_vel"
+   ]
+  },
+  {
+   "id": "foot_contacts",
+   "type": "contact",
+   "name": "Foot contacts",
+   "bodies": "feet",
+   "threshold_n": 1.0,
+   "outputs": [
+    "feet_contact"
+   ]
+  },
+  {
+   "id": "estimator",
+   "type": "state_estimator",
+   "name": "State estimator",
+   "inputs": [
+    "imu",
+    "encoders",
+    "foot_contacts"
+   ],
+   "noise": {
+    "velocity": 0.1
+   },
+   "outputs": [
+    "base_lin_vel"
+   ]
+  },
+  {
+   "id": "d435",
+   "type": "depth_camera",
+   "name": "Depth camera · RealSense D435",
+   "mount": {
+    "link": "d435_left_imager_link"
+   },
+   "resolution": [
+    848,
+    480
+   ],
+   "fov_deg": [
+    87,
+    58
+   ],
+   "range_m": [
+    0.3,
+    3.0
+   ],
+   "rate_hz": 30,
+   "latency_ms": 30,
+   "noise": {
+    "depth_pct": 2.0
+   },
+   "outputs": [
+    "depth_image",
+    "height_map"
+   ]
+  },
+  {
+   "id": "mid360",
+   "type": "lidar",
+   "name": "Lidar · Livox MID-360",
+   "mount": {
+    "link": "mid360_link"
+   },
+   "fov_deg": [
+    360,
+    59
+   ],
+   "elevation_deg": [
+    -7,
+    52
+   ],
+   "range_m": [
+    0.1,
+    40.0
+   ],
+   "rate_hz": 10,
+   "points_per_s": 200000,
+   "latency_ms": 100,
+   "noise": {
+    "range_m": 0.02
+   },
+   "outputs": [
+    "point_cloud",
+    "height_map"
+   ]
+  },
+  {
+   "id": "ground_truth",
+   "type": "privileged",
+   "name": "Simulator truth (training only)",
+   "outputs": [
+    "height_scan",
+    "base_height",
+    "feet_contact"
+   ],
+   "note": "Exact values only a simulator knows: for the critic, or for a teacher policy to distil from."
+  }
+ ],
+ "observations": {
+  "policy": [
+   {
+    "term": "base_lin_vel",
+    "from": "estimator"
+   },
+   {
+    "term": "base_ang_vel",
+    "from": "imu",
+    "scale": 0.25
+   },
+   {
+    "term": "projected_gravity",
+    "from": "imu"
+   },
+   {
+    "term": "velocity_command",
+    "from": "command"
+   },
+   {
+    "term": "joint_pos",
+    "from": "encoders"
+   },
+   {
+    "term": "joint_vel",
+    "from": "encoders",
+    "scale": 0.05
+   },
+   {
+    "term": "last_action",
+    "from": "policy"
+   },
+   {
+    "term": "gait_clock",
+    "from": "policy"
+   },
+   {
+    "term": "height_scan",
+    "from": "ground_truth",
+    "noise": 0.1
+   }
+  ],
+  "critic": [
+   {
+    "term": "feet_contact",
+    "from": "ground_truth",
+    "params": {
+     "bodies": "@feet"
+    }
+   }
+  ]
+ }
+}
