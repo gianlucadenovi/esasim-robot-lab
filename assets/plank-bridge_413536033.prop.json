@@ -1,0 +1,143 @@
+{
+ "format": "esasim.prop/1",
+ "name": "plank-bridge",
+ "title": "Plank bridge on blocks",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  2.4,
+  0.5,
+  0.29
+ ],
+ "bounds": [
+  [
+   -1.2,
+   -0.25,
+   0.0
+  ],
+  [
+   1.2,
+   0.25,
+   0.29
+  ]
+ ],
+ "fixed": true,
+ "model": "plank-bridge_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 189.3,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1379
+  ],
+  "inertia_kgm2": [
+   203.30425,
+   200.76155,
+   4.9878
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "concrete",
+   "pine"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.27
+   ],
+   "half_size": [
+    1.2,
+    0.175,
+    0.02
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 16.8,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -1.05,
+    0.0,
+    0.125
+   ],
+   "half_size": [
+    0.15,
+    0.25,
+    0.125
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 86.25,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.05,
+    0.0,
+    0.125
+   ],
+   "half_size": [
+    0.15,
+    0.25,
+    0.125
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 86.25,
+   "density": 2300.0
+  }
+ ],
+ "uses": "A narrow raised walkway with a step up and a step down.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

@@ -1,0 +1,144 @@
+{
+  "format": "esasim.policy-card/1",
+  "task": {
+    "name": "g1-standup",
+    "description": "The Unitree G1 learns to get up from wherever a fall left it and to stay standing. Each attempt starts lying on the floor in a pose made by dropping the robot; it has 10 s. At first an upward help on its torso makes getting up possible; the help is taken away as it succeeds.",
+    "digest": "7b9680074b42"
+  },
+  "robot": {
+    "file": "unitree_g1.xml",
+    "base": "pelvis",
+    "floating_base": true,
+    "mass_kg": 33.34
+  },
+  "control": {
+    "rate_hz": 50.0,
+    "action_type": "joint_position",
+    "action_scale": 0.5,
+    "action_clip": 5.0,
+    "joints": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "default_pose": [
+      -0.312,
+      0.0,
+      0.0,
+      0.669,
+      -0.363,
+      0.0,
+      -0.312,
+      0.0,
+      0.0,
+      0.669,
+      -0.363,
+      0.0,
+      0.0,
+      0.0,
+      0.073,
+      0.2,
+      0.2,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      -0.2,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target": "default_pose + action \u00d7 action_scale (joint position targets for the robot's position servos)"
+  },
+  "inputs": {
+    "size": 96,
+    "layout": [
+      {
+        "term": "base_lin_vel",
+        "size": 3,
+        "noise": 0.1
+      },
+      {
+        "term": "base_ang_vel",
+        "size": 3,
+        "noise": 0.2
+      },
+      {
+        "term": "projected_gravity",
+        "size": 3,
+        "noise": 0.05
+      },
+      {
+        "term": "joint_pos",
+        "size": 29,
+        "noise": 0.03,
+        "per": "joint"
+      },
+      {
+        "term": "joint_vel",
+        "size": 29,
+        "noise": 1.5,
+        "per": "joint"
+      },
+      {
+        "term": "last_action",
+        "size": 29,
+        "per": "joint"
+      }
+    ],
+    "normalization": "built into the ONNX network"
+  },
+  "outputs": {
+    "size": 29,
+    "meaning": "one action per joint, in the order of control.joints"
+  },
+  "scores": {
+    "score": 100.0,
+    "success_pct": 100.0,
+    "help_pct": 0.0,
+    "measured_on": "training attempts (see Evaluate for held-out conditions)"
+  },
+  "training": {
+    "task_digest": "7b9680074b42",
+    "device": "NVIDIA GeForce RTX 3070 (MuJoCo Warp)",
+    "robots": 4096,
+    "steps_m": 271.2,
+    "minutes": 90.0,
+    "iterations": 2069,
+    "algorithm": "PPO",
+    "seed": 1,
+    "stopped": "time"
+  },
+  "made": "2026-11-29 00:44 UTC",
+  "generator": "EsaSim Robot Lab"
+}

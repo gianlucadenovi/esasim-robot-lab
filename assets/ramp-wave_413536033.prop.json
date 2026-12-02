@@ -1,0 +1,182 @@
+{
+ "format": "esasim.prop/1",
+ "name": "ramp-wave",
+ "title": "Wave ramp \u00b7 up, down, up",
+ "category": "Ramps",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  4.293,
+  1.2,
+  0.3
+ ],
+ "bounds": [
+  [
+   -2.144,
+   -0.6,
+   0.0
+  ],
+  [
+   2.15,
+   0.6,
+   0.3
+  ]
+ ],
+ "fixed": true,
+ "model": "ramp-wave_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1385.544,
+  "center_of_mass": [
+   0.7859,
+   0.0,
+   0.1497
+  ],
+  "inertia_kgm2": [
+   2274.61831,
+   2117.72497,
+   175.63723
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.7037,
+   0.0,
+   0.7105
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -1.4378,
+    0.0,
+    0.1207
+   ],
+   "half_size": [
+    0.7215,
+    0.6,
+    0.03
+   ],
+   "euler": [
+    0,
+    -0.20944,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 238.9476,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2616,
+    0.0,
+    0.1707
+   ],
+   "half_size": [
+    0.481,
+    0.6,
+    0.03
+   ],
+   "euler": [
+    0,
+    0.20944,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 159.2984,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.6793,
+    0.0,
+    0.1707
+   ],
+   "half_size": [
+    0.481,
+    0.6,
+    0.03
+   ],
+   "euler": [
+    0,
+    -0.20944,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 159.2984,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.6497,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.5,
+    0.6,
+    0.15
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 828.0,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Changing slopes underfoot without stopping.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

@@ -1,0 +1,18 @@
+<mujoco model="stairs-l-landing">
+  <!-- Stairs with a landing · L-shaped · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stairs-l-landing" pos="0 0 0">
+      <geom name="stairs-l-landing_0" pos="-1.16 -0.56 0.075" type="box" size="0.14 0.6 0.075" mass="115.92" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_1" pos="-0.88 -0.56 0.15" type="box" size="0.14 0.6 0.15" mass="231.84" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_2" pos="-0.6 -0.56 0.225" type="box" size="0.14 0.6 0.225" mass="347.76" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_3" pos="-0.32 -0.56 0.3" type="box" size="0.14 0.6 0.3" mass="463.68" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_4" pos="-0.04 -0.56 0.375" type="box" size="0.14 0.6 0.375" mass="579.6" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_5" pos="0.7 -0.56 0.375" type="box" size="0.6 0.6 0.375" mass="2484" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_6" pos="0.7 0.18 0.45" type="box" size="0.6 0.14 0.45" mass="695.52" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_7" pos="0.7 0.46 0.525" type="box" size="0.6 0.14 0.525" mass="811.44" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_8" pos="0.7 0.74 0.6" type="box" size="0.6 0.14 0.6" mass="927.36" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-l-landing_9" pos="0.7 1.02 0.675" type="box" size="0.6 0.14 0.675" mass="1043.28" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

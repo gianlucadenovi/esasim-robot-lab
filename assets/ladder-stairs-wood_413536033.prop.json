@@ -1,0 +1,303 @@
+{
+ "format": "esasim.prop/1",
+ "name": "ladder-stairs-wood",
+ "title": "Wooden step ladder stairs \u00b7 7 steps",
+ "category": "Stairs",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.068,
+  0.74,
+  1.725
+ ],
+ "bounds": [
+  [
+   -0.534,
+   -0.37,
+   0.0
+  ],
+  [
+   0.534,
+   0.37,
+   1.725
+  ]
+ ],
+ "fixed": true,
+ "model": "ladder-stairs-wood_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 21.296,
+  "center_of_mass": [
+   0.009,
+   0.0,
+   0.8578
+  ],
+  "inertia_kgm2": [
+   7.80333,
+   6.17578,
+   1.68102
+  ],
+  "inertia_frame_quat": [
+   0.9657,
+   0.0,
+   0.25967,
+   0.0
+  ],
+  "materials": [
+   "hardwood",
+   "pine"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.3637,
+    0.0,
+    0.205
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.2367,
+    0.0,
+    0.425
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.1097,
+    0.0,
+    0.645
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0173,
+    0.0,
+    0.865
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.1443,
+    0.0,
+    1.085
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.2714,
+    0.0,
+    1.305
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.3984,
+    0.0,
+    1.525
+   ],
+   "half_size": [
+    0.08,
+    0.33,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.584,
+   "density": 500.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.35,
+    0.85
+   ],
+   "half_size": [
+    0.9815,
+    0.02,
+    0.05
+   ],
+   "euler": [
+    0,
+    -1.0472,
+    0
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.1038,
+   "density": 650.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.35,
+    0.85
+   ],
+   "half_size": [
+    0.9815,
+    0.02,
+    0.05
+   ],
+   "euler": [
+    0,
+    -1.0472,
+    0
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.1038,
+   "density": 650.0
+  }
+ ],
+ "uses": "A very steep climb with handrails: for hands and feet together.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

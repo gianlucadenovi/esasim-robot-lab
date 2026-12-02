@@ -1,0 +1,143 @@
+{
+ "format": "esasim.prop/1",
+ "name": "low-beam-duck",
+ "title": "Low beam \u00b7 duck under",
+ "category": "Doors and passages",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.15,
+  2.12,
+  1.22
+ ],
+ "bounds": [
+  [
+   -0.075,
+   -1.06,
+   0.0
+  ],
+  [
+   0.075,
+   1.06,
+   1.22
+  ]
+ ],
+ "fixed": true,
+ "model": "low-beam-duck_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 80.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.6809
+  ],
+  "inertia_kgm2": [
+   84.18327,
+   72.95976,
+   11.43111
+  ],
+  "inertia_frame_quat": [
+   0.70711,
+   0.70711,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "painted steel",
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -1.0,
+    0.6
+   ],
+   "half_size": [
+    0.06,
+    0.06,
+    0.6
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 34.2234,
+   "density": 1980.52
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    1.0,
+    0.6
+   ],
+   "half_size": [
+    0.06,
+    0.06,
+    0.6
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 34.2234,
+   "density": 1980.52
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    1.16
+   ],
+   "half_size": [
+    0.075,
+    1.06,
+    0.06
+   ],
+   "material": "painted steel",
+   "friction": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 11.5531,
+   "density": 302.76
+  }
+ ],
+ "uses": "Bending to fit under something low.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

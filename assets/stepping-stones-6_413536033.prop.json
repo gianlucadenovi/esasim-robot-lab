@@ -1,0 +1,217 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stepping-stones-6",
+ "title": "Stepping stones \u00b7 6 pads",
+ "category": "Steps",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  3.65,
+  0.76,
+  0.1
+ ],
+ "bounds": [
+  [
+   -1.825,
+   -0.38,
+   0.0
+  ],
+  [
+   1.825,
+   0.38,
+   0.1
+  ]
+ ],
+ "fixed": true,
+ "model": "stepping-stones-6_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 220.8,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.05
+  ],
+  "inertia_kgm2": [
+   285.13192,
+   275.84626,
+   9.65366
+  ],
+  "inertia_frame_quat": [
+   -0.01718,
+   0.7069,
+   0.01718,
+   0.7069
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -1.625,
+    -0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.975,
+    0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.325,
+    -0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.325,
+    0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.975,
+    -0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.625,
+    0.18,
+    0.05
+   ],
+   "half_size": [
+    0.2,
+    0.2,
+    0.05
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 36.8,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Precise foot placement: each foot must land on a pad.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

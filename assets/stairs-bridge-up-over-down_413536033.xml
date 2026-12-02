@@ -1,0 +1,17 @@
+<mujoco model="stairs-bridge-up-over-down">
+  <!-- Stair bridge · up, across, down · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stairs-bridge-up-over-down" pos="0 0 0">
+      <geom name="stairs-bridge-up-over-down_0" pos="-1.8 0 0.075" type="box" size="0.15 0.6 0.075" mass="124.2" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_1" pos="-1.5 0 0.15" type="box" size="0.15 0.6 0.15" mass="248.4" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_2" pos="-1.2 0 0.225" type="box" size="0.15 0.6 0.225" mass="372.6" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_3" pos="-0.9 0 0.3" type="box" size="0.15 0.6 0.3" mass="496.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_4" pos="0 0 0.3" type="box" size="0.75 0.6 0.3" mass="2484" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_5" pos="0.9 0 0.3" type="box" size="0.15 0.6 0.3" mass="496.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_6" pos="1.2 0 0.225" type="box" size="0.15 0.6 0.225" mass="372.6" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_7" pos="1.5 0 0.15" type="box" size="0.15 0.6 0.15" mass="248.4" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-bridge-up-over-down_8" pos="1.8 0 0.075" type="box" size="0.15 0.6 0.075" mass="124.2" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

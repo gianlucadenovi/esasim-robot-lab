@@ -1,0 +1,217 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stairs-steep-6-steps",
+ "title": "Steep stairs \u00b7 6 \u00d7 20 cm",
+ "category": "Stairs",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.32,
+  1.0,
+  1.204
+ ],
+ "bounds": [
+  [
+   -0.66,
+   -0.5,
+   0.0
+  ],
+  [
+   0.66,
+   0.5,
+   1.204
+  ]
+ ],
+ "fixed": true,
+ "model": "stairs-steep-6-steps_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 2125.2,
+  "center_of_mass": [
+   0.1833,
+   0.0,
+   0.4333
+  ],
+  "inertia_kgm2": [
+   499.58677,
+   433.13937,
+   287.7526
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.42737,
+   0.0,
+   0.90408
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.55,
+    0.0,
+    0.1
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.1
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 101.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.33,
+    0.0,
+    0.2
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.2
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 202.4,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.11,
+    0.0,
+    0.3
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.3
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 303.6,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.11,
+    0.0,
+    0.4
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.4
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 404.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.33,
+    0.0,
+    0.5
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.5
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 506.0,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.55,
+    0.0,
+    0.6
+   ],
+   "half_size": [
+    0.11,
+    0.5,
+    0.6
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 607.2,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Hard stairs: high risers and short treads, near the limit of a humanoid's reach.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

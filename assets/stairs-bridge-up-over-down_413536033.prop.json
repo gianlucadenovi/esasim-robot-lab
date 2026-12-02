@@ -1,0 +1,292 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stairs-bridge-up-over-down",
+ "title": "Stair bridge \u00b7 up, across, down",
+ "category": "Stairs",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  3.9,
+  1.2,
+  0.6
+ ],
+ "bounds": [
+  [
+   -1.95,
+   -0.6,
+   0.0
+  ],
+  [
+   1.95,
+   0.6,
+   0.6
+  ]
+ ],
+ "fixed": true,
+ "model": "stairs-bridge-up-over-down_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 4968.0,
+  "center_of_mass": [
+   -0.0,
+   0.0,
+   0.2625
+  ],
+  "inertia_kgm2": [
+   4881.06,
+   4426.95375,
+   738.21375
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -1.8,
+    0.0,
+    0.075
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.075
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 124.2,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -1.5,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.15
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 248.4,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -1.2,
+    0.0,
+    0.225
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.225
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 372.6,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.9,
+    0.0,
+    0.3
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.3
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 496.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "half_size": [
+    0.75,
+    0.6,
+    0.3
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2484.0,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.9,
+    0.0,
+    0.3
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.3
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 496.8,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.2,
+    0.0,
+    0.225
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.225
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 372.6,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.5,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.15
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 248.4,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.8,
+    0.0,
+    0.075
+   ],
+   "half_size": [
+    0.15,
+    0.6,
+    0.075
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 124.2,
+   "density": 2300.0
+  }
+ ],
+ "uses": "A full crossing: climb, walk on top, then descend facing forward.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

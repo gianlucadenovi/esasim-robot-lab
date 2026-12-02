@@ -1,0 +1,13 @@
+<mujoco model="stool">
+  <!-- Stool · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stool" pos="0 0 0">
+      <freejoint name="stool_free"/>
+      <geom name="stool_0" pos="0 0 0.43" type="cylinder" size="0.17 0.02" mass="1.8977" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="stool_1" pos="0.11 0 0.205" type="box" size="0.0175 0.0175 0.205" mass="0.3674" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="stool_2" pos="-0.055 0.0953 0.205" type="box" size="0.0175 0.0175 0.205" mass="0.3674" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="stool_3" pos="-0.055 -0.0953 0.205" type="box" size="0.0175 0.0175 0.205" mass="0.3674" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

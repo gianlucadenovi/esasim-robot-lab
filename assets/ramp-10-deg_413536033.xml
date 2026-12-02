@@ -1,0 +1,10 @@
+<mujoco model="ramp-10-deg">
+  <!-- Ramp · 10 degrees · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="ramp-10-deg" pos="0 0 0">
+      <geom name="ramp-10-deg_0" pos="-0.4974 0 0.1205" type="box" size="0.8638 0.6 0.03" euler="0 -0.17453 0" mass="286.096" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ramp-10-deg_1" pos="0.8533 0 0.15" type="box" size="0.5 0.6 0.15" mass="828" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

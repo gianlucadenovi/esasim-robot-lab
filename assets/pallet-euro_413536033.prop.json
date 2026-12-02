@@ -1,0 +1,267 @@
+{
+ "format": "esasim.prop/1",
+ "name": "pallet-euro",
+ "title": "Euro pallet",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.2,
+  0.8,
+  0.133
+ ],
+ "bounds": [
+  [
+   -0.6,
+   -0.4,
+   0.0
+  ],
+  [
+   0.6,
+   0.4,
+   0.133
+  ]
+ ],
+ "fixed": false,
+ "model": "pallet-euro_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 25.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.0588
+  ],
+  "inertia_kgm2": [
+   4.92335,
+   3.076,
+   1.9297
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "pine"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.35,
+    0.039
+   ],
+   "half_size": [
+    0.6,
+    0.05,
+    0.039
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.3449,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.039
+   ],
+   "half_size": [
+    0.6,
+    0.05,
+    0.039
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.3449,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.35,
+    0.039
+   ],
+   "half_size": [
+    0.6,
+    0.05,
+    0.039
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.3449,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.5,
+    0.0,
+    0.122
+   ],
+   "half_size": [
+    0.05,
+    0.4,
+    0.011
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1931,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.25,
+    0.0,
+    0.122
+   ],
+   "half_size": [
+    0.05,
+    0.4,
+    0.011
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1931,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.122
+   ],
+   "half_size": [
+    0.05,
+    0.4,
+    0.011
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1931,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.25,
+    0.0,
+    0.122
+   ],
+   "half_size": [
+    0.05,
+    0.4,
+    0.011
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1931,
+   "density": 677.87
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.5,
+    0.0,
+    0.122
+   ],
+   "half_size": [
+    0.05,
+    0.4,
+    0.011
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1931,
+   "density": 677.87
+  }
+ ],
+ "uses": "A common warehouse obstacle: step on it, step over its boards.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

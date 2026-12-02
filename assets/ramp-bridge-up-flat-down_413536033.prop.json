@@ -1,0 +1,152 @@
+{
+ "format": "esasim.prop/1",
+ "name": "ramp-bridge-up-flat-down",
+ "title": "Ramp bridge \u00b7 up, flat, down",
+ "category": "Ramps",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  4.186,
+  1.4,
+  0.4
+ ],
+ "bounds": [
+  [
+   -2.093,
+   -0.7,
+   0.0
+  ],
+  [
+   2.093,
+   0.7,
+   0.4
+  ]
+ ],
+ "fixed": true,
+ "model": "ramp-bridge-up-flat-down_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 2142.774,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1919
+  ],
+  "inertia_kgm2": [
+   1728.91235,
+   1408.02486,
+   379.08535
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -1.3464,
+    0.0,
+    0.171
+   ],
+   "half_size": [
+    0.7727,
+    0.7,
+    0.03
+   ],
+   "euler": [
+    0,
+    -0.2618,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 298.587,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "half_size": [
+    0.6,
+    0.7,
+    0.2
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1545.6,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.3464,
+    0.0,
+    0.171
+   ],
+   "half_size": [
+    0.7727,
+    0.7,
+    0.03
+   ],
+   "euler": [
+    0,
+    0.2618,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 298.587,
+   "density": 2300.0
+  }
+ ],
+ "uses": "A full crossing on slopes: uphill, level, downhill.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

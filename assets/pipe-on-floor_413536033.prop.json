@@ -1,0 +1,195 @@
+{
+ "format": "esasim.prop/1",
+ "name": "pipe-on-floor",
+ "title": "Pipe on the floor \u00b7 20 cm",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.3,
+  2.5,
+  0.2
+ ],
+ "bounds": [
+  [
+   -0.15,
+   -1.25,
+   0.0
+  ],
+  [
+   0.15,
+   1.25,
+   0.2
+  ]
+ ],
+ "fixed": true,
+ "model": "pipe-on-floor_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 45.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.0999
+  ],
+  "inertia_kgm2": [
+   23.58377,
+   23.58312,
+   0.22602
+  ],
+  "inertia_frame_quat": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "materials": [
+   "hardwood",
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.1,
+   "half_height": 1.25,
+   "euler": [
+    1.5708,
+    0,
+    0
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 44.9318,
+   "density": 572.09
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.12,
+    1.0,
+    0.03
+   ],
+   "half_size": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0171,
+   "density": 47.37
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.12,
+    1.0,
+    0.03
+   ],
+   "half_size": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0171,
+   "density": 47.37
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.12,
+    -1.0,
+    0.03
+   ],
+   "half_size": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0171,
+   "density": 47.37
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.12,
+    -1.0,
+    0.03
+   ],
+   "half_size": [
+    0.03,
+    0.05,
+    0.03
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.0171,
+   "density": 47.37
+  }
+ ],
+ "uses": "Stepping over something round and high.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

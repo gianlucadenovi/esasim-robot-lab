@@ -1,0 +1,451 @@
+{
+ "format": "esasim.robot-lab-status/1",
+ "time": "2026-11-30 03:14:58",
+ "scenarios": [
+  {
+   "name": "h1-stand",
+   "file": "h1-stand.task.json",
+   "ok": true,
+   "notes": [
+    "Note: the policy reads simulator truth: height_scan (from ground_truth). A policy trained on it may fail on the real robot."
+   ],
+   "description": "Scenario 1 \u00b7 Stand: the H1 holds its balance on flat ground, asked to stand still, shoved now and then.",
+   "policy_inputs": 260,
+   "critic_inputs": 262,
+   "actions": 19,
+   "rewards": [
+    {
+     "name": "track_lin_vel_xy",
+     "weight": 1.0
+    },
+    {
+     "name": "track_ang_vel_z",
+     "weight": 1.0
+    },
+    {
+     "name": "ang_vel_xy_l2",
+     "weight": -0.05
+    },
+    {
+     "name": "joint_acc_l2",
+     "weight": -1.25e-07
+    },
+    {
+     "name": "action_rate",
+     "weight": -0.005
+    },
+    {
+     "name": "feet_air_time",
+     "weight": 0.25
+    },
+    {
+     "name": "feet_slide",
+     "weight": -0.25
+    },
+    {
+     "name": "ankle_limits",
+     "weight": -1.0
+    },
+    {
+     "name": "hips_still",
+     "weight": -0.2
+    },
+    {
+     "name": "arms_still",
+     "weight": -0.2
+    },
+    {
+     "name": "torso_still",
+     "weight": -0.1
+    },
+    {
+     "name": "flat_orientation",
+     "weight": -1.0
+    },
+    {
+     "name": "terminated",
+     "weight": -200.0
+    },
+    {
+     "name": "stand_still",
+     "weight": -0.2
+    }
+   ],
+   "terrain": null,
+   "minutes": 15,
+   "digest": "b145a5bb872f"
+  },
+  {
+   "name": "h1-walk",
+   "file": "h1-walk.task.json",
+   "ok": true,
+   "notes": [
+    "Note: the policy reads simulator truth: height_scan (from ground_truth). A policy trained on it may fail on the real robot."
+   ],
+   "description": "Scenario 2 \u00b7 Walk: walking on flat ground at the commanded speed and turning rate, one foot after the other. Rewards after the G1/H1 walk of the Humanoid project (MuJoCo Playground's joystick task): a step is never worth less than nothing.",
+   "policy_inputs": 260,
+   "critic_inputs": 262,
+   "actions": 19,
+   "rewards": [
+    {
+     "name": "track_lin_vel_xy",
+     "weight": 1.0
+    },
+    {
+     "name": "track_ang_vel_z",
+     "weight": 0.75
+    },
+    {
+     "name": "alive",
+     "weight": 0.5
+    },
+    {
+     "name": "ang_vel_xy_l2",
+     "weight": -0.05
+    },
+    {
+     "name": "joint_acc_l2",
+     "weight": -1.25e-07
+    },
+    {
+     "name": "action_rate",
+     "weight": -0.01
+    },
+    {
+     "name": "feet_air_time",
+     "weight": 2.0
+    },
+    {
+     "name": "feet_phase",
+     "weight": 1.0
+    },
+    {
+     "name": "feet_slide",
+     "weight": -0.25
+    },
+    {
+     "name": "ankle_limits",
+     "weight": -1.0
+    },
+    {
+     "name": "hips_still",
+     "weight": -0.25
+    },
+    {
+     "name": "knees_near_default",
+     "weight": -0.1
+    },
+    {
+     "name": "arms_still",
+     "weight": -0.2
+    },
+    {
+     "name": "torso_still",
+     "weight": -0.1
+    },
+    {
+     "name": "flat_orientation",
+     "weight": -2.0
+    },
+    {
+     "name": "terminated",
+     "weight": -100.0
+    },
+    {
+     "name": "stand_still",
+     "weight": -1.0
+    }
+   ],
+   "terrain": null,
+   "minutes": 90,
+   "digest": "7eb44305393a"
+  },
+  {
+   "name": "h1-stairs-slopes",
+   "file": "h1-stairs-slopes.task.json",
+   "ok": true,
+   "notes": [
+    "Note: the policy reads simulator truth: height_scan (from ground_truth). A policy trained on it may fail on the real robot."
+   ],
+   "description": "Scenario 3 \u00b7 Stairs and slopes: walking up and down stairs and slopes and over rough ground, harder rows as the robot masters easier ones.",
+   "policy_inputs": 260,
+   "critic_inputs": 262,
+   "actions": 19,
+   "rewards": [
+    {
+     "name": "track_lin_vel_xy",
+     "weight": 1.0
+    },
+    {
+     "name": "track_ang_vel_z",
+     "weight": 0.75
+    },
+    {
+     "name": "alive",
+     "weight": 0.5
+    },
+    {
+     "name": "ang_vel_xy_l2",
+     "weight": -0.05
+    },
+    {
+     "name": "joint_acc_l2",
+     "weight": -1.25e-07
+    },
+    {
+     "name": "action_rate",
+     "weight": -0.01
+    },
+    {
+     "name": "feet_air_time",
+     "weight": 2.0
+    },
+    {
+     "name": "feet_phase",
+     "weight": 1.0
+    },
+    {
+     "name": "feet_slide",
+     "weight": -0.25
+    },
+    {
+     "name": "ankle_limits",
+     "weight": -1.0
+    },
+    {
+     "name": "hips_still",
+     "weight": -0.2
+    },
+    {
+     "name": "arms_still",
+     "weight": -0.2
+    },
+    {
+     "name": "torso_still",
+     "weight": -0.1
+    },
+    {
+     "name": "flat_orientation",
+     "weight": -2.0
+    },
+    {
+     "name": "terminated",
+     "weight": -200.0
+    },
+    {
+     "name": "stand_still",
+     "weight": -0.2
+    }
+   ],
+   "terrain": {
+    "rows": 10,
+    "cols": 18,
+    "kinds": [
+     "boxes",
+     "flat",
+     "rough",
+     "slope_down",
+     "slope_up",
+     "stairs_down",
+     "stairs_up"
+    ]
+   },
+   "minutes": 60,
+   "digest": "72e22598e5a3"
+  },
+  {
+   "name": "h1-obstacles",
+   "file": "h1-obstacles.task.json",
+   "ok": true,
+   "notes": [
+    "Note: the policy reads simulator truth: height_scan (from ground_truth). A policy trained on it may fail on the real robot."
+   ],
+   "description": "Scenario 4 \u00b7 Obstacles: everything before, plus bars to step or jump over and blocks to climb, up to 30 cm.",
+   "policy_inputs": 260,
+   "critic_inputs": 262,
+   "actions": 19,
+   "rewards": [
+    {
+     "name": "track_lin_vel_xy",
+     "weight": 1.0
+    },
+    {
+     "name": "track_ang_vel_z",
+     "weight": 0.75
+    },
+    {
+     "name": "alive",
+     "weight": 0.5
+    },
+    {
+     "name": "ang_vel_xy_l2",
+     "weight": -0.05
+    },
+    {
+     "name": "joint_acc_l2",
+     "weight": -1.25e-07
+    },
+    {
+     "name": "action_rate",
+     "weight": -0.01
+    },
+    {
+     "name": "feet_air_time",
+     "weight": 2.0
+    },
+    {
+     "name": "feet_phase",
+     "weight": 1.0
+    },
+    {
+     "name": "feet_slide",
+     "weight": -0.25
+    },
+    {
+     "name": "ankle_limits",
+     "weight": -1.0
+    },
+    {
+     "name": "hips_still",
+     "weight": -0.2
+    },
+    {
+     "name": "arms_still",
+     "weight": -0.2
+    },
+    {
+     "name": "torso_still",
+     "weight": -0.1
+    },
+    {
+     "name": "flat_orientation",
+     "weight": -2.0
+    },
+    {
+     "name": "terminated",
+     "weight": -200.0
+    },
+    {
+     "name": "stand_still",
+     "weight": -0.2
+    }
+   ],
+   "terrain": {
+    "rows": 10,
+    "cols": 18,
+    "kinds": [
+     "boxes",
+     "flat",
+     "hurdles",
+     "rough",
+     "slope_down",
+     "slope_up",
+     "stairs_down",
+     "stairs_up"
+    ]
+   },
+   "minutes": 60,
+   "digest": "fcc912c8d436"
+  }
+ ],
+ "robot": {
+  "file": "unitree_h1.xml",
+  "mass_kg": 51.62,
+  "dof": 25,
+  "joints": [
+   "torso",
+   "left_shoulder_pitch",
+   "left_shoulder_roll",
+   "left_shoulder_yaw",
+   "left_elbow",
+   "right_shoulder_pitch",
+   "right_shoulder_roll",
+   "right_shoulder_yaw",
+   "right_elbow",
+   "left_hip_yaw",
+   "left_hip_roll",
+   "left_hip_pitch",
+   "left_knee",
+   "left_ankle",
+   "right_hip_yaw",
+   "right_hip_roll",
+   "right_hip_pitch",
+   "right_knee",
+   "right_ankle"
+  ],
+  "base": "pelvis",
+  "floating": true,
+  "sensors": [
+   {
+    "link": "d435_left_imager_link",
+    "on": "torso_link",
+    "kind": "depth camera (RealSense D435)"
+   },
+   {
+    "link": "d435_rgb_module_link",
+    "on": "torso_link",
+    "kind": "depth camera (RealSense D435)"
+   },
+   {
+    "link": "imu_link",
+    "on": "torso_link",
+    "kind": "IMU"
+   },
+   {
+    "link": "mid360_link",
+    "on": "torso_link",
+    "kind": "lidar (Livox MID-360)"
+   }
+  ],
+  "observation_layout": [
+   {
+    "term": "base_lin_vel",
+    "size": 3,
+    "noise": 0.1
+   },
+   {
+    "term": "base_ang_vel",
+    "size": 3,
+    "scale": 0.25,
+    "noise": 0.2
+   },
+   {
+    "term": "projected_gravity",
+    "size": 3,
+    "noise": 0.05
+   },
+   {
+    "term": "velocity_command",
+    "size": 3
+   },
+   {
+    "term": "joint_pos",
+    "size": 19,
+    "noise": 0.01,
+    "per": "joint"
+   },
+   {
+    "term": "joint_vel",
+    "size": 19,
+    "scale": 0.05,
+    "noise": 1.5,
+    "per": "joint"
+   },
+   {
+    "term": "last_action",
+    "size": 19,
+    "per": "joint"
+   },
+   {
+    "term": "gait_clock",
+    "size": 4
+   },
+   {
+    "term": "height_scan",
+    "size": 187,
+    "noise": 0.1
+   }
+  ]
+ },
+ "chain_ok": true
+}

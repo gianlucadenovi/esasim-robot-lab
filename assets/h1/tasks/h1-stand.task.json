@@ -1,0 +1,38 @@
+{
+ "format": "esasim.robot-task/1",
+ "name": "h1-stand",
+ "description": "Scenario 1 · Stand: the H1 holds its balance on flat ground, asked to stand still, shoved now and then.",
+ "robot": {"file": "unitree_h1.xml"},
+ "scene": {"timestep": 0.005, "friction": 1.0},
+ "actions": {"type": "joint_position", "clip": 5.0},
+ "commands": {"lin_x": [0, 0], "lin_y": [0, 0], "ang_z": [0, 0], "resample_s": [10, 10], "still_share": 1.0},
+ "observations": "profile",
+ "conditions": {"torso_down": {"term": "body_contact", "params": {"bodies": ["@torso"]}}, "pelvis_low": {"term": "base_low_on_ground", "params": {"min_height": "@fall_height"}}},
+ "rewards": [
+  {"term": "track_lin_vel_xy", "weight": 1.0, "params": {"std": 0.5}},
+  {"term": "track_ang_vel_z", "weight": 1.0, "params": {"std": 0.5}},
+  {"term": "ang_vel_xy_l2", "weight": -0.05},
+  {"term": "joint_acc_l2", "weight": -1.25e-07},
+  {"term": "action_rate", "weight": -0.005},
+  {"term": "feet_air_time", "weight": 0.25, "params": {"bodies": "@feet", "threshold": 0.4}},
+  {"term": "feet_slide", "weight": -0.25, "params": {"bodies": "@feet"}},
+  {"term": "joint_limits_of", "name": "ankle_limits", "weight": -1.0, "params": {"joints": "@group:ankles"}},
+  {"term": "joint_deviation_l1", "name": "hips_still", "weight": -0.2, "params": {"joints": "@group:hips_yaw_roll"}},
+  {"term": "joint_deviation_l1", "name": "arms_still", "weight": -0.2, "params": {"joints": "@group:arms"}},
+  {"term": "joint_deviation_l1", "name": "torso_still", "weight": -0.1, "params": {"joints": "@group:torso"}},
+  {"term": "tilt_l2", "name": "flat_orientation", "weight": -1.0},
+  {"term": "terminated", "weight": -200.0},
+  {"term": "stand_still", "weight": -0.2}
+ ],
+ "terminations": [
+  {"term": "time_out", "seconds": 20},
+  {"term": "condition", "name": "torso_down"},
+  {"term": "condition", "name": "pelvis_low"}
+ ],
+ "events": {"startup": [], "reset": [{"term": "random_yaw"}, {"term": "random_xy", "params": {"range": 0.5}}, {"term": "joint_noise", "params": {"scale": 0.1}}], "interval": [{"term": "push", "params": {"every_s": [4, 8], "speed": [0.2, 0.8]}}]},
+ "curriculum_terms": [],
+ "success": {"survive": true},
+ "training": {"preset": "locomotion", "horizon": 24, "hidden": [512, 256, 128], "learning_rate": 0.001, "schedule": "adaptive", "desired_kl": 0.01, "entropy": 0.005, "init_std": 1.0, "epochs": 5, "minibatches": 4, "gamma": 0.99, "lam": 0.95, "clip": 0.2, "backend": "auto", "minutes": 15},
+ "evaluation": {"episodes": 400, "seed": 1000},
+ "credits": "Unitree H1 (BSD-3-Clause, Unitree Robotics), from NVIDIA Isaac Sim's robot assets. Rewards and gains after Isaac Lab's H1 locomotion task (BSD-3-Clause)."
+}

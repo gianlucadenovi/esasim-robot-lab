@@ -1,0 +1,167 @@
+{
+ "format": "esasim.prop/1",
+ "name": "sofa-two-seat",
+ "title": "Sofa \u00b7 two seats",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.895,
+  1.6,
+  0.85
+ ],
+ "bounds": [
+  [
+   -0.448,
+   -0.8,
+   0.0
+  ],
+  [
+   0.448,
+   0.8,
+   0.85
+  ]
+ ],
+ "fixed": false,
+ "model": "sofa-two-seat_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 45.0,
+  "center_of_mass": [
+   -0.0456,
+   0.0,
+   0.3126
+  ],
+  "inertia_kgm2": [
+   14.20074,
+   11.92049,
+   5.04117
+  ],
+  "inertia_frame_quat": [
+   0.6056,
+   0.6056,
+   -0.36503,
+   0.36503
+  ],
+  "materials": [
+   "upholstery"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0225,
+    0.0,
+    0.22
+   ],
+   "half_size": [
+    0.425,
+    0.8,
+    0.22
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 33.66,
+   "density": 56.25
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.3475,
+    0.0,
+    0.62
+   ],
+   "half_size": [
+    0.1,
+    0.8,
+    0.23
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 8.28,
+   "density": 56.25
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0225,
+    -0.72,
+    0.5
+   ],
+   "half_size": [
+    0.425,
+    0.08,
+    0.1
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 1.53,
+   "density": 56.25
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0225,
+    0.72,
+    0.5
+   ],
+   "half_size": [
+    0.425,
+    0.08,
+    0.1
+   ],
+   "material": "upholstery",
+   "friction": [
+    0.9,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.05,
+    0.9
+   ],
+   "mass_kg": 1.53,
+   "density": 56.25
+  }
+ ],
+ "uses": "A large soft obstacle; sitting down on a low seat.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

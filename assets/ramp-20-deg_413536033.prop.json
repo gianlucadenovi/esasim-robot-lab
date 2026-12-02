@@ -1,0 +1,122 @@
+{
+ "format": "esasim.prop/1",
+ "name": "ramp-20-deg",
+ "title": "Ramp \u00b7 20 degrees",
+ "category": "Ramps",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.824,
+  1.2,
+  0.3
+ ],
+ "bounds": [
+  [
+   -0.907,
+   -0.6,
+   0.0
+  ],
+  [
+   0.917,
+   0.6,
+   0.3
+  ]
+ ],
+ "fixed": true,
+ "model": "ramp-20-deg_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 973.255,
+  "center_of_mass": [
+   0.2812,
+   0.0,
+   0.1458
+  ],
+  "inertia_kgm2": [
+   297.06861,
+   187.49492,
+   124.00751
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.6944,
+   0.0,
+   0.71959
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.4949,
+    0.0,
+    0.1218
+   ],
+   "half_size": [
+    0.4386,
+    0.6,
+    0.03
+   ],
+   "euler": [
+    0,
+    -0.34907,
+    0
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 145.2546,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.4173,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.5,
+    0.6,
+    0.15
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 828.0,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Walking up and down a slope at the angle the scenario asks.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

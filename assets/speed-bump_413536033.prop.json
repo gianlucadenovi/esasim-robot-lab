@@ -1,0 +1,94 @@
+{
+ "format": "esasim.prop/1",
+ "name": "speed-bump",
+ "title": "Speed bump",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.34,
+  2.0,
+  0.07
+ ],
+ "bounds": [
+  [
+   -0.17,
+   -1.0,
+   0.0
+  ],
+  [
+   0.17,
+   1.0,
+   0.07
+  ]
+ ],
+ "fixed": true,
+ "model": "speed-bump_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 199.742,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   -0.1
+  ],
+  "inertia_kgm2": [
+   68.02414,
+   68.02414,
+   2.88629
+  ],
+  "inertia_frame_quat": [
+   0.70711,
+   0.70711,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "rubber"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "radius": 0.17,
+   "half_height": 1.0,
+   "euler": [
+    1.5708,
+    0,
+    0
+   ],
+   "material": "rubber",
+   "friction": [
+    1.1,
+    0.01,
+    0.0002
+   ],
+   "solref": [
+    0.04,
+    0.8
+   ],
+   "mass_kg": 199.7425,
+   "density": 1100.0
+  }
+ ],
+ "uses": "A low rounded bump to walk over without tripping.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

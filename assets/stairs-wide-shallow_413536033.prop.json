@@ -1,0 +1,167 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stairs-wide-shallow",
+ "title": "Wide shallow steps \u00b7 4 \u00d7 8 cm",
+ "category": "Stairs",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.8,
+  2.4,
+  0.32
+ ],
+ "bounds": [
+  [
+   -0.9,
+   -1.2,
+   0.0
+  ],
+  [
+   0.9,
+   1.2,
+   0.32
+  ]
+ ],
+ "fixed": true,
+ "model": "stairs-wide-shallow_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1987.2,
+  "center_of_mass": [
+   0.225,
+   0.0,
+   0.12
+  ],
+  "inertia_kgm2": [
+   1392.80728,
+   964.62464,
+   449.71992
+  ],
+  "inertia_frame_quat": [
+   0.47858,
+   0.47858,
+   -0.52054,
+   0.52054
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.675,
+    0.0,
+    0.04
+   ],
+   "half_size": [
+    0.225,
+    1.2,
+    0.04
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 198.72,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.225,
+    0.0,
+    0.08
+   ],
+   "half_size": [
+    0.225,
+    1.2,
+    0.08
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 397.44,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.225,
+    0.0,
+    0.12
+   ],
+   "half_size": [
+    0.225,
+    1.2,
+    0.12
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 596.16,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.675,
+    0.0,
+    0.16
+   ],
+   "half_size": [
+    0.225,
+    1.2,
+    0.16
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 794.88,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Gentle steps several robots can take side by side.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

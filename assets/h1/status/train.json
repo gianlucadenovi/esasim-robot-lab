@@ -1,0 +1,15 @@
+{
+ "format": "esasim.robot-lab-train/1",
+ "results": [
+  {
+   "score": 47.7,
+   "success_pct": 100.0,
+   "help_pct": 0.0,
+   "steps_m": 440.8,
+   "device": "NVIDIA GeForce RTX 3070 (MuJoCo Warp)",
+   "stopped": "time",
+   "skip_rest": false,
+   "scenario": "h1-walk"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "format": "esasim.prop/1",
+ "name": "hurdle-10-cm",
+ "title": "Hurdle bar \u00b7 10 cm",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.4,
+  1.5,
+  0.12
+ ],
+ "bounds": [
+  [
+   -0.2,
+   -0.75,
+   0.0
+  ],
+  [
+   0.2,
+   0.75,
+   0.12
+  ]
+ ],
+ "fixed": false,
+ "model": "hurdle-10-cm_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 6.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.0347
+  ],
+  "inertia_kgm2": [
+   2.79615,
+   2.75538,
+   0.05773
+  ],
+  "inertia_frame_quat": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "materials": [
+   "painted steel",
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "radius": 0.02,
+   "half_height": 0.75,
+   "euler": [
+    1.5708,
+    0,
+    0
+   ],
+   "material": "painted steel",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1025,
+   "density": 584.89
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.72,
+    0.05
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.05
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.6122,
+   "density": 3826.17
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.72,
+    0.01
+   ],
+   "half_size": [
+    0.2,
+    0.03,
+    0.01
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.8366,
+   "density": 3826.17
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.72,
+    0.05
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.05
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.6122,
+   "density": 3826.17
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.72,
+    0.01
+   ],
+   "half_size": [
+    0.2,
+    0.03,
+    0.01
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.8366,
+   "density": 3826.17
+  }
+ ],
+ "uses": "Lifting the feet high enough: the swing a hurdle needs. It is light and topples when a foot catches it.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

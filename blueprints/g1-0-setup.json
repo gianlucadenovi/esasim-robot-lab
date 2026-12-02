@@ -6,7 +6,7 @@
     "name": "G1 · 0 · Setup",
     "description": "The Unitree G1 (Menagerie meshes, Playground physics): its dashboard, scenarios, training and tests, kept in the g1 folder.",
     "published_version": 23,
-    "updated": "2026-12-01 14:47:09",
+    "updated": "2026-12-02 04:34:10",
     "graph": {
         "nodes": [
             {

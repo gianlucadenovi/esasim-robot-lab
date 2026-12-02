@@ -1,0 +1,192 @@
+{
+ "format": "esasim.prop/1",
+ "name": "table-dining",
+ "title": "Dining table",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.4,
+  0.8,
+  0.75
+ ],
+ "bounds": [
+  [
+   -0.7,
+   -0.4,
+   0.0
+  ],
+  [
+   0.7,
+   0.4,
+   0.75
+  ]
+ ],
+ "fixed": false,
+ "model": "table-dining_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 25.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.6688
+  ],
+  "inertia_kgm2": [
+   6.77959,
+   5.87368,
+   2.31197
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "pine"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.735
+   ],
+   "half_size": [
+    0.7,
+    0.4,
+    0.015
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 20.5882,
+   "density": 612.75
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.64,
+    -0.34,
+    0.36
+   ],
+   "half_size": [
+    0.025,
+    0.025,
+    0.36
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1029,
+   "density": 612.75
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.64,
+    0.34,
+    0.36
+   ],
+   "half_size": [
+    0.025,
+    0.025,
+    0.36
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1029,
+   "density": 612.75
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.64,
+    -0.34,
+    0.36
+   ],
+   "half_size": [
+    0.025,
+    0.025,
+    0.36
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1029,
+   "density": 612.75
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.64,
+    0.34,
+    0.36
+   ],
+   "half_size": [
+    0.025,
+    0.025,
+    0.36
+   ],
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.1029,
+   "density": 612.75
+  }
+ ],
+ "uses": "Reaching across a table, putting things on it, walking around it.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

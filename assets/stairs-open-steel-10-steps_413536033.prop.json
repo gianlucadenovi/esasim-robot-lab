@@ -1,0 +1,377 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stairs-open-steel-10-steps",
+ "title": "Open steel stairs \u00b7 10 steps",
+ "category": "Stairs",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  2.705,
+  0.98,
+  1.685
+ ],
+ "bounds": [
+  [
+   -1.352,
+   -0.49,
+   0.0
+  ],
+  [
+   1.352,
+   0.49,
+   1.685
+  ]
+ ],
+ "fixed": true,
+ "model": "stairs-open-steel-10-steps_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 1118.2,
+  "center_of_mass": [
+   -0.0,
+   0.0,
+   0.8394
+  ],
+  "inertia_kgm2": [
+   1000.37872,
+   869.17115,
+   137.49107
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.48851,
+   0.0,
+   0.87256
+  ],
+  "materials": [
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -1.17,
+    0.0,
+    0.14
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.91,
+    0.0,
+    0.3
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.65,
+    0.0,
+    0.46
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.39,
+    0.0,
+    0.62
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.13,
+    0.0,
+    0.78
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.13,
+    0.0,
+    0.94
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.39,
+    0.0,
+    1.1
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.65,
+    0.0,
+    1.26
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.91,
+    0.0,
+    1.42
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    1.17,
+    0.0,
+    1.58
+   ],
+   "half_size": [
+    0.13,
+    0.45,
+    0.02
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 73.476,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.47,
+    0.8
+   ],
+   "half_size": [
+    1.5264,
+    0.02,
+    0.1
+   ],
+   "euler": [
+    0,
+    -0.55165,
+    0
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 191.7201,
+   "density": 7850.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    -0.47,
+    0.8
+   ],
+   "half_size": [
+    1.5264,
+    0.02,
+    0.1
+   ],
+   "euler": [
+    0,
+    -0.55165,
+    0
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 191.7201,
+   "density": 7850.0
+  }
+ ],
+ "uses": "Industrial stairs: thin treads with gaps between them, a harder foothold.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

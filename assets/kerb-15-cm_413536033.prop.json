@@ -1,0 +1,92 @@
+{
+ "format": "esasim.prop/1",
+ "name": "kerb-15-cm",
+ "title": "Kerb \u00b7 15 cm",
+ "category": "Steps",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.3,
+  3.0,
+  0.15
+ ],
+ "bounds": [
+  [
+   -0.15,
+   -1.5,
+   0.0
+  ],
+  [
+   0.15,
+   1.5,
+   0.15
+  ]
+ ],
+ "fixed": true,
+ "model": "kerb-15-cm_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 310.5,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.075
+  ],
+  "inertia_kgm2": [
+   233.45719,
+   2.91094,
+   235.20375
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.075
+   ],
+   "half_size": [
+    0.15,
+    1.5,
+    0.075
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 310.5,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Stepping onto a pavement, at an angle or straight.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

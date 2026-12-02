@@ -1,0 +1,17 @@
+<mujoco model="ladder-stairs-wood">
+  <!-- Wooden step ladder stairs · 7 steps · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="ladder-stairs-wood" pos="0 0 0">
+      <geom name="ladder-stairs-wood_0" pos="-0.3637 0 0.205" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_1" pos="-0.2367 0 0.425" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_2" pos="-0.1097 0 0.645" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_3" pos="0.0173 0 0.865" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_4" pos="0.1443 0 1.085" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_5" pos="0.2714 0 1.305" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_6" pos="0.3984 0 1.525" type="box" size="0.08 0.33 0.015" mass="1.584" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_7" pos="0 0.35 0.85" type="box" size="0.9815 0.02 0.05" euler="0 -1.0472 0" mass="5.1038" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="ladder-stairs-wood_8" pos="0 -0.35 0.85" type="box" size="0.9815 0.02 0.05" euler="0 -1.0472 0" mass="5.1038" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

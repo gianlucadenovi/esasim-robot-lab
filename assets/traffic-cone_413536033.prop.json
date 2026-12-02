@@ -1,0 +1,159 @@
+{
+ "format": "esasim.prop/1",
+ "name": "traffic-cone",
+ "title": "Traffic cone",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.34,
+  0.34,
+  0.5
+ ],
+ "bounds": [
+  [
+   -0.17,
+   -0.17,
+   0.0
+  ],
+  [
+   0.17,
+   0.17,
+   0.5
+  ]
+ ],
+ "fixed": false,
+ "model": "traffic-cone_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 1.5,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.1654
+  ],
+  "inertia_kgm2": [
+   0.03052,
+   0.03052,
+   0.01267
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "PVC",
+   "polypropylene"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.015
+   ],
+   "half_size": [
+    0.17,
+    0.17,
+    0.015
+   ],
+   "material": "polypropylene",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3072,
+   "density": 88.59
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "radius": 0.115,
+   "half_height": 0.12,
+   "material": "PVC",
+   "friction": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.8834,
+   "density": 88.59
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.32
+   ],
+   "radius": 0.086,
+   "half_height": 0.05,
+   "material": "PVC",
+   "friction": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.2058,
+   "density": 88.59
+  },
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.435
+   ],
+   "radius": 0.0535,
+   "half_height": 0.065,
+   "material": "PVC",
+   "friction": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.1036,
+   "density": 88.59
+  }
+ ],
+ "uses": "Weaving between markers; noticing what it knocks over.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

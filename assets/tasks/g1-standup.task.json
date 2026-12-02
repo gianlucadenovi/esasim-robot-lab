@@ -1,0 +1,71 @@
+{
+  "format": "esasim.robot-task/1",
+  "name": "g1-standup",
+  "description": "The Unitree G1 learns to get up from wherever a fall left it and to stay standing. Each attempt starts lying on the floor in a pose made by dropping the robot; it has 10 s. At first an upward help on its torso makes getting up possible; the help is taken away as it succeeds.",
+  "robot": {
+    "file": "unitree_g1.xml",
+    "base": "pelvis",
+    "keyframe": "knees_bent"
+  },
+  "scene": { "floor": "flat", "timestep": 0.002 },
+  "control": { "rate_hz": 50 },
+  "actions": { "type": "joint_position", "scale": 0.5, "clip": 5.0 },
+  "observations": {
+    "policy": [
+      { "term": "base_lin_vel", "noise": 0.1 },
+      { "term": "base_ang_vel", "noise": 0.2 },
+      { "term": "projected_gravity", "noise": 0.05 },
+      { "term": "joint_pos", "noise": 0.03 },
+      { "term": "joint_vel", "noise": 1.5 },
+      { "term": "last_action" }
+    ],
+    "critic": [
+      { "term": "base_lin_vel" },
+      { "term": "base_ang_vel" },
+      { "term": "projected_gravity" },
+      { "term": "joint_pos" },
+      { "term": "joint_vel" },
+      { "term": "last_action" },
+      { "term": "base_height" },
+      { "term": "body_up", "params": { "body": "torso_link" } },
+      { "term": "contacts", "params": { "geoms": ["left_foot", "right_foot"], "against": "floor" } },
+      { "term": "base_lin_vel_world" }
+    ]
+  },
+  "conditions": {
+    "standing": { "term": "body_up", "params": { "min_height": 0.65, "upright_body": "torso_link", "min_upright": 0.85 } }
+  },
+  "rewards": [
+    { "name": "height", "term": "height_progress", "weight": 3.0, "params": { "low": 0.2, "high": 0.75 } },
+    { "term": "upright", "weight": 2.0, "params": { "body": "torso_link", "power": 2 } },
+    { "name": "pose", "term": "default_pose", "weight": 2.0, "params": { "sigma": 2.0 }, "when": "standing" },
+    { "name": "feet", "term": "contacts_all", "weight": 0.5, "params": { "geoms": ["left_foot", "right_foot"], "against": "floor" }, "when": "standing" },
+    { "term": "still", "weight": 1.0, "params": { "sigma": 0.1 }, "when": "standing" },
+    { "term": "action_rate", "weight": -0.01 },
+    { "term": "joint_vel_l2", "weight": -0.0001 },
+    { "term": "joint_limits", "weight": -1.0 }
+  ],
+  "terminations": [
+    { "term": "time_out", "seconds": 10 }
+  ],
+  "success": { "condition": "standing", "hold_s": 0.5 },
+  "events": {
+    "startup": [
+      { "term": "pose_bank_from_drops", "params": { "rounds": 3, "height": [1.0, 1.2], "keep_below": 0.45 } }
+    ],
+    "reset": [
+      { "term": "from_pose_bank", "params": { "default_share": 0.12 } },
+      { "term": "random_yaw" },
+      { "term": "random_xy", "params": { "range": 0.5 } }
+    ]
+  },
+  "curriculum_terms": [
+    { "term": "lift_assist", "params": { "body": "torso_link", "start": 0.8, "below_height": 0.7, "step": 0.05, "promote_at": 0.6 } }
+  ],
+  "training": {
+    "preset": "standup",
+    "environments": "auto",
+    "minutes": 90
+  },
+  "evaluation": { "episodes": 200, "seed": 1000 }
+}

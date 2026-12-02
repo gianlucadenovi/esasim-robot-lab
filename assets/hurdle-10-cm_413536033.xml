@@ -1,0 +1,14 @@
+<mujoco model="hurdle-10-cm">
+  <!-- Hurdle bar · 10 cm · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="hurdle-10-cm" pos="0 0 0">
+      <freejoint name="hurdle-10-cm_free"/>
+      <geom name="hurdle-10-cm_0" pos="0 0 0.1" type="cylinder" size="0.02 0.75" euler="1.5708 0 0" mass="1.1025" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="hurdle-10-cm_1" pos="0 0.72 0.05" type="box" size="0.02 0.02 0.05" mass="0.6122" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="hurdle-10-cm_2" pos="0 0.72 0.01" type="box" size="0.2 0.03 0.01" mass="1.8366" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="hurdle-10-cm_3" pos="0 -0.72 0.05" type="box" size="0.02 0.02 0.05" mass="0.6122" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="hurdle-10-cm_4" pos="0 -0.72 0.01" type="box" size="0.2 0.03 0.01" mass="1.8366" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

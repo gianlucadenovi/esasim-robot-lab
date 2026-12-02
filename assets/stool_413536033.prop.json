@@ -1,0 +1,165 @@
+{
+ "format": "esasim.prop/1",
+ "name": "stool",
+ "title": "Stool",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.34,
+  0.34,
+  0.45
+ ],
+ "bounds": [
+  [
+   -0.17,
+   -0.17,
+   0.0
+  ],
+  [
+   0.17,
+   0.17,
+   0.45
+  ]
+ ],
+ "fixed": false,
+ "model": "stool_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 3.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.3473
+  ],
+  "inertia_kgm2": [
+   0.07149,
+   0.07148,
+   0.04099
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "hardwood",
+   "pine"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "cylinder",
+   "pos": [
+    0.0,
+    0.0,
+    0.43
+   ],
+   "radius": 0.17,
+   "half_height": 0.02,
+   "material": "pine",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.8977,
+   "density": 522.55
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.11,
+    0.0,
+    0.205
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.205
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3674,
+   "density": 731.56
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.055,
+    0.0953,
+    0.205
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.205
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3674,
+   "density": 731.56
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.055,
+    -0.0953,
+    0.205
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.205
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.3674,
+   "density": 731.56
+  }
+ ],
+ "uses": "A small seat that is easy to knock over.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

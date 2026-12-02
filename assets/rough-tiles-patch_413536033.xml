@@ -1,0 +1,72 @@
+<mujoco model="rough-tiles-patch">
+  <!-- Rough tiles · 2 × 2 m · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="rough-tiles-patch" pos="0 0 0">
+      <geom name="rough-tiles-patch_0" pos="-0.875 -0.875 0.0206" type="box" size="0.1225 0.1225 0.0206" mass="5.6955" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_1" pos="-0.875 -0.625 0.0274" type="box" size="0.1225 0.1225 0.0274" mass="7.5739" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_2" pos="-0.875 -0.375 0.0244" type="box" size="0.1225 0.1225 0.0244" mass="6.735" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_3" pos="-0.875 -0.125 0.0106" type="box" size="0.1225 0.1225 0.0106" mass="2.9352" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_4" pos="-0.875 0.125 0.0125" type="box" size="0.1225 0.1225 0.0125" mass="3.4526" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_5" pos="-0.875 0.375 0.0268" type="box" size="0.1225 0.1225 0.0268" mass="7.4106" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_6" pos="-0.875 0.625 0.0051" type="box" size="0.1225 0.1225 0.0051" mass="1.4169" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_7" pos="-0.875 0.875 0.0255" type="box" size="0.1225 0.1225 0.0255" mass="7.0494" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_8" pos="-0.625 -0.875 0.0249" type="box" size="0.1225 0.1225 0.0249" mass="6.8826" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_9" pos="-0.625 -0.625 0.0167" type="box" size="0.1225 0.1225 0.0167" mass="4.6107" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_10" pos="-0.625 -0.375 0.0126" type="box" size="0.1225 0.1225 0.0126" mass="3.4724" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_11" pos="-0.625 -0.125 0.012" type="box" size="0.1225 0.1225 0.012" mass="3.3025" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_12" pos="-0.625 0.125 0.0114" type="box" size="0.1225 0.1225 0.0114" mass="3.1399" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_13" pos="-0.625 0.375 0.0161" type="box" size="0.1225 0.1225 0.0161" mass="4.4529" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_14" pos="-0.625 0.625 0.0176" type="box" size="0.1225 0.1225 0.0176" mass="4.8634" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_15" pos="-0.625 0.875 0.0188" type="box" size="0.1225 0.1225 0.0188" mass="5.2013" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_16" pos="-0.375 -0.875 0.0299" type="box" size="0.1225 0.1225 0.0299" mass="8.2524" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_17" pos="-0.375 -0.625 0.0248" type="box" size="0.1225 0.1225 0.0248" mass="6.8522" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_18" pos="-0.375 -0.375 0.0206" type="box" size="0.1225 0.1225 0.0206" mass="5.6754" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_19" pos="-0.375 -0.125 0.0297" type="box" size="0.1225 0.1225 0.0297" mass="8.2072" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_20" pos="-0.375 0.125 0.0104" type="box" size="0.1225 0.1225 0.0104" mass="2.8668" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_21" pos="-0.375 0.375 0.009" type="box" size="0.1225 0.1225 0.009" mass="2.4865" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_22" pos="-0.375 0.625 0.0203" type="box" size="0.1225 0.1225 0.0203" mass="5.6089" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_23" pos="-0.375 0.875 0.0061" type="box" size="0.1225 0.1225 0.0061" mass="1.6839" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_24" pos="-0.125 -0.875 0.0059" type="box" size="0.1225 0.1225 0.0059" mass="1.6269" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_25" pos="-0.125 -0.625 0.0179" type="box" size="0.1225 0.1225 0.0179" mass="4.9348" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_26" pos="-0.125 -0.375 0.0167" type="box" size="0.1225 0.1225 0.0167" mass="4.5987" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_27" pos="-0.125 -0.125 0.0279" type="box" size="0.1225 0.1225 0.0279" mass="7.7117" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_28" pos="-0.125 0.125 0.0207" type="box" size="0.1225 0.1225 0.0207" mass="5.724" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_29" pos="-0.125 0.375 0.0179" type="box" size="0.1225 0.1225 0.0179" mass="4.9295" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_30" pos="-0.125 0.625 0.0174" type="box" size="0.1225 0.1225 0.0174" mass="4.8104" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_31" pos="-0.125 0.875 0.0112" type="box" size="0.1225 0.1225 0.0112" mass="3.0891" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_32" pos="0.125 -0.875 0.0053" type="box" size="0.1225 0.1225 0.0053" mass="1.462" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_33" pos="0.125 -0.625 0.0098" type="box" size="0.1225 0.1225 0.0098" mass="2.7087" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_34" pos="0.125 -0.375 0.0223" type="box" size="0.1225 0.1225 0.0223" mass="6.1576" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_35" pos="0.125 -0.125 0.01" type="box" size="0.1225 0.1225 0.01" mass="2.7653" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_36" pos="0.125 0.125 0.0142" type="box" size="0.1225 0.1225 0.0142" mass="3.9314" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_37" pos="0.125 0.375 0.0051" type="box" size="0.1225 0.1225 0.0051" mass="1.4064" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_38" pos="0.125 0.625 0.0258" type="box" size="0.1225 0.1225 0.0258" mass="7.1103" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_39" pos="0.125 0.875 0.0089" type="box" size="0.1225 0.1225 0.0089" mass="2.4468" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_40" pos="0.375 -0.875 0.0117" type="box" size="0.1225 0.1225 0.0117" mass="3.2278" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_41" pos="0.375 -0.625 0.027" type="box" size="0.1225 0.1225 0.027" mass="7.4574" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_42" pos="0.375 -0.375 0.0177" type="box" size="0.1225 0.1225 0.0177" mass="4.8996" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_43" pos="0.375 -0.125 0.0262" type="box" size="0.1225 0.1225 0.0262" mass="7.2283" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_44" pos="0.375 0.125 0.021" type="box" size="0.1225 0.1225 0.021" mass="5.7965" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_45" pos="0.375 0.375 0.0235" type="box" size="0.1225 0.1225 0.0235" mass="6.5009" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_46" pos="0.375 0.625 0.0073" type="box" size="0.1225 0.1225 0.0073" mass="2.0122" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_47" pos="0.375 0.875 0.0185" type="box" size="0.1225 0.1225 0.0185" mass="5.116" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_48" pos="0.625 -0.875 0.0177" type="box" size="0.1225 0.1225 0.0177" mass="4.8857" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_49" pos="0.625 -0.625 0.0268" type="box" size="0.1225 0.1225 0.0268" mass="7.3953" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_50" pos="0.625 -0.375 0.014" type="box" size="0.1225 0.1225 0.014" mass="3.8743" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_51" pos="0.625 -0.125 0.02" type="box" size="0.1225 0.1225 0.02" mass="5.5098" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_52" pos="0.625 0.125 0.0065" type="box" size="0.1225 0.1225 0.0065" mass="1.7896" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_53" pos="0.625 0.375 0.0147" type="box" size="0.1225 0.1225 0.0147" mass="4.0563" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_54" pos="0.625 0.625 0.0131" type="box" size="0.1225 0.1225 0.0131" mass="3.6105" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_55" pos="0.625 0.875 0.0088" type="box" size="0.1225 0.1225 0.0088" mass="2.4174" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_56" pos="0.875 -0.875 0.0254" type="box" size="0.1225 0.1225 0.0254" mass="7.0157" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_57" pos="0.875 -0.625 0.0145" type="box" size="0.1225 0.1225 0.0145" mass="3.9998" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_58" pos="0.875 -0.375 0.0295" type="box" size="0.1225 0.1225 0.0295" mass="8.1367" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_59" pos="0.875 -0.125 0.0197" type="box" size="0.1225 0.1225 0.0197" mass="5.4532" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_60" pos="0.875 0.125 0.0201" type="box" size="0.1225 0.1225 0.0201" mass="5.5572" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_61" pos="0.875 0.375 0.0209" type="box" size="0.1225 0.1225 0.0209" mass="5.7846" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_62" pos="0.875 0.625 0.0219" type="box" size="0.1225 0.1225 0.0219" mass="6.05" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="rough-tiles-patch_63" pos="0.875 0.875 0.0088" type="box" size="0.1225 0.1225 0.0088" mass="2.4214" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

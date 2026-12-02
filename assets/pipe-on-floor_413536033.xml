@@ -1,0 +1,13 @@
+<mujoco model="pipe-on-floor">
+  <!-- Pipe on the floor · 20 cm · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="pipe-on-floor" pos="0 0 0">
+      <geom name="pipe-on-floor_0" pos="0 0 0.1" type="cylinder" size="0.1 1.25" euler="1.5708 0 0" mass="44.9318" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="pipe-on-floor_1" pos="0.12 1 0.03" type="box" size="0.03 0.05 0.03" mass="0.0171" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="pipe-on-floor_2" pos="-0.12 1 0.03" type="box" size="0.03 0.05 0.03" mass="0.0171" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="pipe-on-floor_3" pos="0.12 -1 0.03" type="box" size="0.03 0.05 0.03" mass="0.0171" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="pipe-on-floor_4" pos="-0.12 -1 0.03" type="box" size="0.03 0.05 0.03" mass="0.0171" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

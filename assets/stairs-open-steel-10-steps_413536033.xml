@@ -1,0 +1,20 @@
+<mujoco model="stairs-open-steel-10-steps">
+  <!-- Open steel stairs · 10 steps · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stairs-open-steel-10-steps" pos="0 0 0">
+      <geom name="stairs-open-steel-10-steps_0" pos="-1.17 0 0.14" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_1" pos="-0.91 0 0.3" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_2" pos="-0.65 0 0.46" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_3" pos="-0.39 0 0.62" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_4" pos="-0.13 0 0.78" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_5" pos="0.13 0 0.94" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_6" pos="0.39 0 1.1" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_7" pos="0.65 0 1.26" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_8" pos="0.91 0 1.42" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_9" pos="1.17 0 1.58" type="box" size="0.13 0.45 0.02" mass="73.476" friction="0.45 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_10" pos="0 0.47 0.8" type="box" size="1.5264 0.02 0.1" euler="0 -0.55165 0" mass="191.72" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-open-steel-10-steps_11" pos="0 -0.47 0.8" type="box" size="1.5264 0.02 0.1" euler="0 -0.55165 0" mass="191.72" friction="0.5 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

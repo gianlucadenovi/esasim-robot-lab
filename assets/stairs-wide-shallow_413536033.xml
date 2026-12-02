@@ -1,0 +1,12 @@
+<mujoco model="stairs-wide-shallow">
+  <!-- Wide shallow steps · 4 × 8 cm · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stairs-wide-shallow" pos="0 0 0">
+      <geom name="stairs-wide-shallow_0" pos="-0.675 0 0.04" type="box" size="0.225 1.2 0.04" mass="198.72" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-wide-shallow_1" pos="-0.225 0 0.08" type="box" size="0.225 1.2 0.08" mass="397.44" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-wide-shallow_2" pos="0.225 0 0.12" type="box" size="0.225 1.2 0.12" mass="596.16" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-wide-shallow_3" pos="0.675 0 0.16" type="box" size="0.225 1.2 0.16" mass="794.88" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

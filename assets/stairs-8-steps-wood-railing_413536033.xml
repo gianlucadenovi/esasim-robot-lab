@@ -1,0 +1,28 @@
+<mujoco model="stairs-8-steps-wood-railing">
+  <!-- Wooden staircase with railings · 8 steps · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stairs-8-steps-wood-railing" pos="0 0 0">
+      <geom name="stairs-8-steps-wood-railing_0" pos="-0.945 0 0.085" type="box" size="0.135 0.5 0.085" mass="29.835" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_1" pos="-0.675 0 0.17" type="box" size="0.135 0.5 0.17" mass="59.67" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_2" pos="-0.405 0 0.255" type="box" size="0.135 0.5 0.255" mass="89.505" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_3" pos="-0.135 0 0.34" type="box" size="0.135 0.5 0.34" mass="119.34" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_4" pos="0.135 0 0.425" type="box" size="0.135 0.5 0.425" mass="149.175" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_5" pos="0.405 0 0.51" type="box" size="0.135 0.5 0.51" mass="179.01" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_6" pos="0.675 0 0.595" type="box" size="0.135 0.5 0.595" mass="208.845" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_7" pos="0.945 0 0.68" type="box" size="0.135 0.5 0.68" mass="238.68" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_8" pos="-1.03 0.48 0.62" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_9" pos="-0.5275 0.48 0.9175" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_10" pos="-0.025 0.48 1.215" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_11" pos="0.4775 0.48 1.5125" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_12" pos="0.98 0.48 1.81" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_13" pos="-0.025 0.48 1.665" type="box" size="1.1979 0.025 0.025" euler="0 -0.53455 0" mass="4.1927" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_14" pos="-1.03 -0.48 0.62" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_15" pos="-0.5275 -0.48 0.9175" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_16" pos="-0.025 -0.48 1.215" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_17" pos="0.4775 -0.48 1.5125" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_18" pos="0.98 -0.48 1.81" type="box" size="0.02 0.02 0.45" mass="1.008" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stairs-8-steps-wood-railing_19" pos="-0.025 -0.48 1.665" type="box" size="1.1979 0.025 0.025" euler="0 -0.53455 0" mass="4.1927" friction="0.6 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>

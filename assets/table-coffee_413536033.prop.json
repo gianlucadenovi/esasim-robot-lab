@@ -1,0 +1,192 @@
+{
+ "format": "esasim.prop/1",
+ "name": "table-coffee",
+ "title": "Coffee table",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.0,
+  0.55,
+  0.425
+ ],
+ "bounds": [
+  [
+   -0.5,
+   -0.275,
+   0.0
+  ],
+  [
+   0.5,
+   0.275,
+   0.425
+  ]
+ ],
+ "fixed": false,
+ "model": "table-coffee_413536033.glb",
+ "physics": {
+  "movable": true,
+  "mass_kg": 12.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.3818
+  ],
+  "inertia_kgm2": [
+   1.53233,
+   1.27604,
+   0.42388
+  ],
+  "inertia_frame_quat": [
+   0.0,
+   0.70711,
+   0.0,
+   0.70711
+  ],
+  "materials": [
+   "hardwood"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 4
+  },
+  "note": "Movable: a free body that robots can push, carry or knock over."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.41
+   ],
+   "half_size": [
+    0.5,
+    0.275,
+    0.015
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 10.3882,
+   "density": 629.59
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.45,
+    -0.22,
+    0.2
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.2
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4029,
+   "density": 629.59
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.45,
+    0.22,
+    0.2
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.2
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4029,
+   "density": 629.59
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.45,
+    -0.22,
+    0.2
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.2
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4029,
+   "density": 629.59
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.45,
+    0.22,
+    0.2
+   ],
+   "half_size": [
+    0.02,
+    0.02,
+    0.2
+   ],
+   "material": "hardwood",
+   "friction": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 0.4029,
+   "density": 629.59
+  }
+ ],
+ "uses": "A low obstacle with a surface to put things on.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

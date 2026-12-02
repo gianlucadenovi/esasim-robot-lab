@@ -1,0 +1,13 @@
+<mujoco model="sofa-two-seat">
+  <!-- Sofa · two seats · EsaSim robot training object (CC0-1.0). Movable (free joint). Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="sofa-two-seat" pos="0 0 0">
+      <freejoint name="sofa-two-seat_free"/>
+      <geom name="sofa-two-seat_0" pos="0.0225 0 0.22" type="box" size="0.425 0.8 0.22" mass="33.66" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="sofa-two-seat_1" pos="-0.3475 0 0.62" type="box" size="0.1 0.8 0.23" mass="8.28" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="sofa-two-seat_2" pos="0.0225 -0.72 0.5" type="box" size="0.425 0.08 0.1" mass="1.53" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+      <geom name="sofa-two-seat_3" pos="0.0225 0.72 0.5" type="box" size="0.425 0.08 0.1" mass="1.53" friction="0.9 0.01 0.0002" solref="0.05 0.9" solimp="0.9 0.95 0.001" condim="4"/>
+    </body>
+  </worldbody>
+</mujoco>

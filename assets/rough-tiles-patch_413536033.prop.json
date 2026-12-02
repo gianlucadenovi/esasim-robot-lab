@@ -1,0 +1,1667 @@
+{
+ "format": "esasim.prop/1",
+ "name": "rough-tiles-patch",
+ "title": "Rough tiles \u00b7 2 \u00d7 2 m",
+ "category": "Obstacles",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  1.995,
+  1.995,
+  0.06
+ ],
+ "bounds": [
+  [
+   -0.998,
+   -0.998,
+   0.0
+  ],
+  [
+   0.998,
+   0.998,
+   0.06
+  ]
+ ],
+ "fixed": true,
+ "model": "rough-tiles-patch_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 305.438,
+  "center_of_mass": [
+   -0.0018,
+   -0.0606,
+   0.0202
+  ],
+  "inertia_kgm2": [
+   204.83685,
+   107.97202,
+   96.97953
+  ],
+  "inertia_frame_quat": [
+   0.02862,
+   0.70668,
+   -0.02637,
+   0.70647
+  ],
+  "materials": [
+   "concrete"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    -0.875,
+    0.0206
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0206
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.6955,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    -0.625,
+    0.0274
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0274
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.5739,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    -0.375,
+    0.0244
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0244
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.735,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    -0.125,
+    0.0106
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0106
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.9352,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    0.125,
+    0.0125
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0125
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.4526,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    0.375,
+    0.0268
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0268
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.4106,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    0.625,
+    0.0051
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0051
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.4169,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.875,
+    0.875,
+    0.0255
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0255
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.0494,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    -0.875,
+    0.0249
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0249
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.8826,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    -0.625,
+    0.0167
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0167
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.6107,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    -0.375,
+    0.0126
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0126
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.4724,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    -0.125,
+    0.012
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.012
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.3025,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    0.125,
+    0.0114
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0114
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.1399,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    0.375,
+    0.0161
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0161
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.4529,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    0.625,
+    0.0176
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0176
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.8634,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.625,
+    0.875,
+    0.0188
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0188
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.2013,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    -0.875,
+    0.0299
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0299
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 8.2524,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    -0.625,
+    0.0248
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0248
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.8522,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    -0.375,
+    0.0206
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0206
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.6754,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    -0.125,
+    0.0297
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0297
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 8.2072,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    0.125,
+    0.0104
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0104
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.8668,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    0.375,
+    0.009
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.009
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.4865,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    0.625,
+    0.0203
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0203
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.6089,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.375,
+    0.875,
+    0.0061
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0061
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.6839,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    -0.875,
+    0.0059
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0059
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.6269,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    -0.625,
+    0.0179
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0179
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.9348,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    -0.375,
+    0.0167
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0167
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.5987,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    -0.125,
+    0.0279
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0279
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.7117,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    0.125,
+    0.0207
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0207
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.724,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    0.375,
+    0.0179
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0179
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.9295,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    0.625,
+    0.0174
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0174
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.8104,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.125,
+    0.875,
+    0.0112
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0112
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.0891,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    -0.875,
+    0.0053
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0053
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.462,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    -0.625,
+    0.0098
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0098
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.7087,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    -0.375,
+    0.0223
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0223
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.1576,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    -0.125,
+    0.01
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.01
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.7653,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    0.125,
+    0.0142
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0142
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.9314,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    0.375,
+    0.0051
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0051
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.4064,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    0.625,
+    0.0258
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0258
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.1103,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.125,
+    0.875,
+    0.0089
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0089
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.4468,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    -0.875,
+    0.0117
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0117
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.2278,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    -0.625,
+    0.027
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.027
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.4574,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    -0.375,
+    0.0177
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0177
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.8996,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    -0.125,
+    0.0262
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0262
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.2283,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    0.125,
+    0.021
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.021
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.7965,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    0.375,
+    0.0235
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0235
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.5009,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    0.625,
+    0.0073
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0073
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.0122,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.375,
+    0.875,
+    0.0185
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0185
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.116,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    -0.875,
+    0.0177
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0177
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.8857,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    -0.625,
+    0.0268
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0268
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.3953,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    -0.375,
+    0.014
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.014
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.8743,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    -0.125,
+    0.02
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.02
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.5098,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    0.125,
+    0.0065
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0065
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.7896,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    0.375,
+    0.0147
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0147
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 4.0563,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    0.625,
+    0.0131
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0131
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.6105,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.625,
+    0.875,
+    0.0088
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0088
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.4174,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    -0.875,
+    0.0254
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0254
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.0157,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    -0.625,
+    0.0145
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0145
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 3.9998,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    -0.375,
+    0.0295
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0295
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 8.1367,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    -0.125,
+    0.0197
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0197
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.4532,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    0.125,
+    0.0201
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0201
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.5572,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    0.375,
+    0.0209
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0209
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 5.7846,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    0.625,
+    0.0219
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0219
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 6.05,
+   "density": 2300.0
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.875,
+    0.875,
+    0.0088
+   ],
+   "half_size": [
+    0.1225,
+    0.1225,
+    0.0088
+   ],
+   "material": "concrete",
+   "friction": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 2.4214,
+   "density": 2300.0
+  }
+ ],
+ "uses": "Uneven ground: no two footholds at the same height.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

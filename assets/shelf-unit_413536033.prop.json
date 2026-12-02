@@ -1,0 +1,267 @@
+{
+ "format": "esasim.prop/1",
+ "name": "shelf-unit",
+ "title": "Shelf unit \u00b7 4 shelves",
+ "category": "Furniture",
+ "units": "m",
+ "up": "z",
+ "origin": "on the floor, at the middle of the object",
+ "size": [
+  0.4,
+  1.0,
+  1.8
+ ],
+ "bounds": [
+  [
+   -0.2,
+   -0.5,
+   0.0
+  ],
+  [
+   0.2,
+   0.5,
+   1.8
+  ]
+ ],
+ "fixed": true,
+ "model": "shelf-unit_413536033.glb",
+ "physics": {
+  "movable": false,
+  "mass_kg": 35.0,
+  "center_of_mass": [
+   0.0,
+   0.0,
+   0.8385
+  ],
+  "inertia_kgm2": [
+   12.84396,
+   9.58459,
+   4.43512
+  ],
+  "inertia_frame_quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "steel"
+  ],
+  "contact": {
+   "friction": "per shape: [sliding, torsional, rolling]",
+   "solref": "per shape: [time constant s, damping ratio] (MuJoCo)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001
+   ],
+   "condim": 3
+  },
+  "note": "Fixed: it does not move; its mass and inertia are given for completeness."
+ },
+ "geoms": [
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "half_size": [
+    0.2,
+    0.5,
+    0.0125
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.1692,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "half_size": [
+    0.2,
+    0.5,
+    0.0125
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.1692,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    1.05
+   ],
+   "half_size": [
+    0.2,
+    0.5,
+    0.0125
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.1692,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "half_size": [
+    0.2,
+    0.5,
+    0.0125
+   ],
+   "material": "steel",
+   "friction": [
+    0.45,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 7.1692,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.18,
+    -0.48,
+    0.9
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.9
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.5808,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    -0.18,
+    0.48,
+    0.9
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.9
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.5808,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.18,
+    -0.48,
+    0.9
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.9
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.5808,
+   "density": 716.92
+  },
+  {
+   "type": "box",
+   "pos": [
+    0.18,
+    0.48,
+    0.9
+   ],
+   "half_size": [
+    0.0175,
+    0.0175,
+    0.9
+   ],
+   "material": "steel",
+   "friction": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "mass_kg": 1.5808,
+   "density": 716.92
+  }
+ ],
+ "uses": "Taking things from and putting them on shelves at different heights.",
+ "license": "CC0-1.0",
+ "made_by": "esacode (EsaSim robot training objects)"
+}

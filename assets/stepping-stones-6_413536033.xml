@@ -1,0 +1,14 @@
+<mujoco model="stepping-stones-6">
+  <!-- Stepping stones · 6 pads · EsaSim robot training object (CC0-1.0). Fixed. Paste the body into your worldbody; move it with pos. -->
+  <compiler angle="radian" eulerseq="xyz"/>
+  <worldbody>
+    <body name="stepping-stones-6" pos="0 0 0">
+      <geom name="stepping-stones-6_0" pos="-1.625 -0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stepping-stones-6_1" pos="-0.975 0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stepping-stones-6_2" pos="-0.325 -0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stepping-stones-6_3" pos="0.325 0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stepping-stones-6_4" pos="0.975 -0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+      <geom name="stepping-stones-6_5" pos="1.625 0.18 0.05" type="box" size="0.2 0.2 0.05" mass="36.8" friction="0.9 0.005 0.0001" solref="0.02 1" solimp="0.9 0.95 0.001" condim="3"/>
+    </body>
+  </worldbody>
+</mujoco>
